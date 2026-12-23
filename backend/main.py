@@ -21,7 +21,10 @@ from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import auth, db
+try:
+    from . import auth, db
+except ImportError:
+    import auth, db
 
 app = FastAPI(title="RescueSync AI Backend", version="2.0.0")
 BASE = Path(__file__).resolve().parent
@@ -231,11 +234,16 @@ def login(payload: LoginRequest, request: Request, response: Response):
     if not account:
         raise HTTPException(status_code=401, detail="Incorrect access password. Please try again.")
     token, expires_at = auth.create_session(account["role"])
+    is_https = (
+        request.url.scheme == "https"
+        or request.headers.get("x-forwarded-proto", "").lower() == "https"
+    )
     response.set_cookie(
         key=auth.SESSION_COOKIE,
         value=token,
         httponly=True,
         samesite="lax",
+        secure=is_https,
         max_age=auth.SESSION_TTL_SECONDS,
         path="/",
     )
@@ -484,8 +492,18 @@ def put_weights(payload: WeightsPayload, user: dict = Depends(auth.require_user)
 
 
 # Static frontend mounted last so /api/* routes take priority
-app.mount(
-    "/",
-    StaticFiles(directory=BASE.parent / "frontend", html=True),
-    name="frontend",
-)
+FRONTEND_DIR = BASE.parent / "frontend"
+if FRONTEND_DIR.is_dir():
+    app.mount(
+        "/",
+        StaticFiles(directory=FRONTEND_DIR, html=True),
+        name="frontend",
+    )
+else:
+    @app.get("/")
+    def missing_frontend():
+        return {
+            "status": "ok",
+            "message": "RescueSync AI backend is running. To serve the frontend UI, set Vercel Root Directory to the repository root.",
+            "health": "/api/health",
+        }

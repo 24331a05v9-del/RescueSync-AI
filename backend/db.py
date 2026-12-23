@@ -2,15 +2,28 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import sqlite3
+import tempfile
 import threading
 from pathlib import Path
 from typing import Any
 
 BASE = Path(__file__).resolve().parent
 SEED_SQLITE_PATH = BASE.parent / "frontend" / "data" / "rescuesync_demo.sqlite"
-LIVE_DB_PATH = BASE / "data" / "rescuesync_live.sqlite"
+
+
+def _resolve_live_db_path() -> Path:
+    override = os.environ.get("RESCUESYNC_DB_PATH")
+    if override:
+        return Path(override)
+    if os.environ.get("VERCEL"):
+        return Path(tempfile.gettempdir()) / "rescuesync_live.sqlite"
+    return BASE / "data" / "rescuesync_live.sqlite"
+
+
+LIVE_DB_PATH = _resolve_live_db_path()
 
 _db_lock = threading.RLock()
 
@@ -19,10 +32,17 @@ WEIGHT_FACTORS = ("severity", "people affected", "time sensitivity", "waiting ti
 
 
 def get_connection() -> sqlite3.Connection:
-    LIVE_DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    if not LIVE_DB_PATH.exists():
-        if SEED_SQLITE_PATH.exists():
-            shutil.copy2(SEED_SQLITE_PATH, LIVE_DB_PATH)
+    global LIVE_DB_PATH
+    try:
+        LIVE_DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+        if not LIVE_DB_PATH.exists() and SEED_SQLITE_PATH.exists():
+            shutil.copyfile(SEED_SQLITE_PATH, LIVE_DB_PATH)
+    except OSError:
+        fallback = Path(tempfile.gettempdir()) / "rescuesync_live.sqlite"
+        fallback.parent.mkdir(parents=True, exist_ok=True)
+        if not fallback.exists() and SEED_SQLITE_PATH.exists():
+            shutil.copyfile(SEED_SQLITE_PATH, fallback)
+        LIVE_DB_PATH = fallback
     conn = sqlite3.connect(str(LIVE_DB_PATH), check_same_thread=False, timeout=15.0)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA journal_mode=WAL;")

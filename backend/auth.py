@@ -11,7 +11,10 @@ from typing import Optional
 
 from fastapi import Depends, HTTPException, Request
 
-from .db import get_connection
+try:
+    from .db import get_connection
+except ImportError:
+    from db import get_connection
 
 SESSION_COOKIE = "rs_session"
 SESSION_TTL_SECONDS = 12 * 3600
