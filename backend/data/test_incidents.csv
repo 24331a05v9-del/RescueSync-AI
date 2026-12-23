@@ -1,0 +1,1001 @@
+record_id,zone,incident_type,severity,people_affected,time_sensitivity,waiting_minutes,trapped_reported,scene_hazard_reported,access_obstructed,simulated_critical_review_flag,urgency_score_target,priority_target,source
+SYN-00004,Gajuwaka,water_rescue,60,1,24,16,0,1,0,0,61,High,synthetic_simulation
+SYN-00036,Madhurawada,medical,45,1,56,0,0,0,0,0,59,Medium,synthetic_simulation
+SYN-00059,Gajuwaka,building_fire,9,5,35,12,0,0,0,0,25,Low,synthetic_simulation
+SYN-00064,MVP Colony,road_collision,51,1,47,23,0,0,0,0,38,Low,synthetic_simulation
+SYN-00075,Dwaraka Nagar,medical,19,2,41,18,0,0,1,0,30,Low,synthetic_simulation
+SYN-00080,Arilova,minor_injury,77,1,48,54,0,0,0,0,53,Medium,synthetic_simulation
+SYN-00082,Madhurawada,road_collision,46,3,35,14,0,0,0,0,55,Medium,synthetic_simulation
+SYN-00098,Maddilapalem,road_collision,67,1,76,39,1,0,0,0,76,High,synthetic_simulation
+SYN-00110,Arilova,road_collision,68,2,89,15,0,0,0,0,73,High,synthetic_simulation
+SYN-00113,RK Beach,building_fire,100,9,100,36,1,0,0,1,100,Critical,synthetic_simulation
+SYN-00117,Gajuwaka,public_safety,98,4,100,13,0,0,0,0,65,High,synthetic_simulation
+SYN-00123,Gajuwaka,public_safety,67,5,51,35,0,1,0,0,84,Critical,synthetic_simulation
+SYN-00125,Arilova,road_collision,48,3,60,33,0,0,0,0,37,Low,synthetic_simulation
+SYN-00132,Rushikonda,medical,66,1,60,36,0,0,0,0,55,Medium,synthetic_simulation
+SYN-00133,Maddilapalem,water_rescue,35,1,7,20,0,1,0,0,29,Low,synthetic_simulation
+SYN-00148,NAD Junction,road_collision,57,4,75,28,0,0,0,0,65,High,synthetic_simulation
+SYN-00152,MVP Colony,public_safety,41,2,45,2,0,0,0,0,30,Low,synthetic_simulation
+SYN-00153,Gajuwaka,medical,45,1,65,27,0,0,0,0,65,High,synthetic_simulation
+SYN-00154,RK Beach,medical,65,1,41,46,0,0,0,0,60,High,synthetic_simulation
+SYN-00182,Gajuwaka,traffic_obstruction,46,2,37,54,0,0,0,0,30,Low,synthetic_simulation
+SYN-00204,Gajuwaka,road_collision,86,3,73,0,0,0,0,0,80,Critical,synthetic_simulation
+SYN-00207,MVP Colony,medical,42,1,47,9,0,1,0,0,48,Medium,synthetic_simulation
+SYN-00216,NAD Junction,public_safety,43,1,37,25,0,0,0,0,27,Low,synthetic_simulation
+SYN-00219,Madhurawada,building_fire,43,3,22,50,1,0,0,0,49,Medium,synthetic_simulation
+SYN-00251,Maddilapalem,minor_injury,0,1,0,12,0,0,0,0,14,Low,synthetic_simulation
+SYN-00253,Maddilapalem,road_collision,0,1,23,7,0,0,0,0,17,Low,synthetic_simulation
+SYN-00258,Maddilapalem,public_safety,30,2,30,37,0,0,0,0,33,Low,synthetic_simulation
+SYN-00261,Gajuwaka,building_fire,94,7,96,26,0,0,0,0,88,Critical,synthetic_simulation
+SYN-00270,Maddilapalem,road_collision,50,2,63,14,0,0,0,0,47,Medium,synthetic_simulation
+SYN-00274,Madhurawada,building_fire,98,6,91,25,0,0,0,1,83,Critical,synthetic_simulation
+SYN-00286,Maddilapalem,water_rescue,32,3,48,48,0,0,0,0,50,Medium,synthetic_simulation
+SYN-00298,MVP Colony,public_safety,41,1,52,36,0,0,0,0,59,Medium,synthetic_simulation
+SYN-00318,Madhurawada,medical,68,1,64,55,0,0,0,0,59,Medium,synthetic_simulation
+SYN-00321,RK Beach,medical,76,1,72,14,0,0,0,0,57,Medium,synthetic_simulation
+SYN-00344,Madhurawada,road_collision,35,1,16,22,0,0,1,0,38,Low,synthetic_simulation
+SYN-00348,Gajuwaka,traffic_obstruction,26,1,14,6,0,0,0,0,13,Low,synthetic_simulation
+SYN-00369,Madhurawada,road_collision,44,3,66,11,0,0,0,0,65,High,synthetic_simulation
+SYN-00398,Madhurawada,medical,32,1,59,36,0,0,0,0,74,High,synthetic_simulation
+SYN-00403,NAD Junction,water_rescue,25,3,47,21,0,1,0,0,50,Medium,synthetic_simulation
+SYN-00404,Dwaraka Nagar,public_safety,26,2,12,40,0,0,0,0,45,Medium,synthetic_simulation
+SYN-00406,RK Beach,medical,8,1,28,41,0,0,0,0,18,Low,synthetic_simulation
+SYN-00411,Arilova,public_safety,54,4,81,50,0,0,0,0,79,High,synthetic_simulation
+SYN-00426,Madhurawada,minor_injury,19,1,38,34,0,0,0,0,25,Low,synthetic_simulation
+SYN-00433,MVP Colony,medical,92,2,58,30,0,0,0,0,72,High,synthetic_simulation
+SYN-00469,Rushikonda,medical,7,1,29,12,0,0,1,0,32,Low,synthetic_simulation
+SYN-00476,MVP Colony,medical,68,1,72,56,0,0,0,0,69,High,synthetic_simulation
+SYN-00482,Dwaraka Nagar,public_safety,4,2,12,16,0,0,0,0,17,Low,synthetic_simulation
+SYN-00485,Gajuwaka,medical,76,1,69,5,0,0,0,0,67,High,synthetic_simulation
+SYN-00500,RK Beach,minor_injury,0,1,31,19,0,0,0,0,10,Low,synthetic_simulation
+SYN-00513,Gajuwaka,road_collision,12,2,57,46,0,0,0,0,45,Medium,synthetic_simulation
+SYN-00519,Madhurawada,public_safety,0,5,18,13,0,0,0,0,31,Low,synthetic_simulation
+SYN-00524,MVP Colony,building_fire,49,6,39,19,0,1,0,0,64,High,synthetic_simulation
+SYN-00525,MVP Colony,road_collision,87,2,100,24,1,1,1,1,100,Critical,synthetic_simulation
+SYN-00537,Madhurawada,road_collision,80,2,80,11,1,0,0,0,76,High,synthetic_simulation
+SYN-00540,Madhurawada,minor_injury,21,1,16,2,0,0,0,0,0,Low,synthetic_simulation
+SYN-00549,Dwaraka Nagar,minor_injury,28,1,18,39,0,0,0,0,40,Medium,synthetic_simulation
+SYN-00556,Madhurawada,building_fire,22,6,33,27,0,1,0,0,34,Low,synthetic_simulation
+SYN-00568,Madhurawada,minor_injury,6,1,33,10,0,0,0,0,4,Low,synthetic_simulation
+SYN-00579,Maddilapalem,public_safety,18,3,0,28,0,1,0,0,47,Medium,synthetic_simulation
+SYN-00593,Arilova,road_collision,28,2,67,21,0,0,0,0,43,Medium,synthetic_simulation
+SYN-00599,NAD Junction,road_collision,79,4,30,58,0,1,0,0,78,High,synthetic_simulation
+SYN-00600,Gajuwaka,medical,61,2,67,41,0,0,0,0,59,Medium,synthetic_simulation
+SYN-00603,Madhurawada,medical,42,1,38,11,0,0,0,0,49,Medium,synthetic_simulation
+SYN-00612,NAD Junction,minor_injury,7,1,35,3,0,0,0,0,13,Low,synthetic_simulation
+SYN-00624,Maddilapalem,building_fire,62,6,59,17,1,1,0,0,72,High,synthetic_simulation
+SYN-00625,RK Beach,minor_injury,31,1,48,37,0,0,0,0,32,Low,synthetic_simulation
+SYN-00630,Dwaraka Nagar,medical,61,1,65,2,0,0,0,0,59,Medium,synthetic_simulation
+SYN-00632,Arilova,public_safety,23,2,33,8,0,0,0,0,14,Low,synthetic_simulation
+SYN-00642,Rushikonda,minor_injury,5,1,25,29,0,0,0,0,11,Low,synthetic_simulation
+SYN-00643,MVP Colony,medical,13,1,21,31,0,0,1,0,21,Low,synthetic_simulation
+SYN-00647,Madhurawada,building_fire,66,5,25,23,0,1,0,0,72,High,synthetic_simulation
+SYN-00648,Maddilapalem,public_safety,50,1,56,51,0,0,0,0,35,Low,synthetic_simulation
+SYN-00658,MVP Colony,medical,61,1,35,32,0,0,0,0,49,Medium,synthetic_simulation
+SYN-00663,Dwaraka Nagar,medical,28,1,40,34,0,0,1,0,62,High,synthetic_simulation
+SYN-00669,Dwaraka Nagar,traffic_obstruction,25,3,9,18,0,0,0,0,22,Low,synthetic_simulation
+SYN-00678,RK Beach,public_safety,47,1,53,43,0,0,0,0,46,Medium,synthetic_simulation
+SYN-00681,RK Beach,public_safety,50,5,36,26,0,0,0,0,53,Medium,synthetic_simulation
+SYN-00682,Arilova,medical,19,2,59,11,0,1,0,0,50,Medium,synthetic_simulation
+SYN-00684,NAD Junction,road_collision,76,4,48,8,0,0,0,0,69,High,synthetic_simulation
+SYN-00686,Dwaraka Nagar,medical,67,1,21,12,0,1,0,0,54,Medium,synthetic_simulation
+SYN-00705,Maddilapalem,building_fire,88,4,88,11,0,1,0,0,90,Critical,synthetic_simulation
+SYN-00709,Dwaraka Nagar,road_collision,84,1,60,46,0,0,0,0,61,High,synthetic_simulation
+SYN-00721,RK Beach,building_fire,71,7,100,16,1,0,0,0,97,Critical,synthetic_simulation
+SYN-00723,Gajuwaka,traffic_obstruction,29,1,14,19,0,0,0,0,28,Low,synthetic_simulation
+SYN-00725,NAD Junction,road_collision,44,6,68,42,0,0,0,0,59,Medium,synthetic_simulation
+SYN-00732,Madhurawada,road_collision,15,3,30,32,0,0,0,0,54,Medium,synthetic_simulation
+SYN-00736,Rushikonda,medical,17,1,29,30,0,0,0,0,32,Low,synthetic_simulation
+SYN-00745,Dwaraka Nagar,building_fire,41,1,45,2,0,1,0,0,47,Medium,synthetic_simulation
+SYN-00756,Gajuwaka,medical,31,1,0,31,0,0,0,0,54,Medium,synthetic_simulation
+SYN-00788,MVP Colony,building_fire,81,5,43,49,1,0,1,0,84,Critical,synthetic_simulation
+SYN-00802,RK Beach,road_collision,63,3,46,11,0,0,0,0,61,High,synthetic_simulation
+SYN-00805,NAD Junction,water_rescue,84,7,74,37,0,0,0,0,81,Critical,synthetic_simulation
+SYN-00808,Maddilapalem,road_collision,48,2,59,25,0,0,1,0,58,Medium,synthetic_simulation
+SYN-00811,Rushikonda,minor_injury,16,1,0,14,0,0,0,0,4,Low,synthetic_simulation
+SYN-00814,MVP Colony,road_collision,28,3,37,25,0,0,0,0,43,Medium,synthetic_simulation
+SYN-00815,NAD Junction,minor_injury,40,1,71,50,0,0,0,0,36,Low,synthetic_simulation
+SYN-00823,Gajuwaka,minor_injury,0,1,0,18,0,0,0,0,9,Low,synthetic_simulation
+SYN-00829,Rushikonda,road_collision,30,1,23,58,0,0,0,0,33,Low,synthetic_simulation
+SYN-00833,NAD Junction,medical,73,1,64,31,0,1,0,0,77,High,synthetic_simulation
+SYN-00847,Arilova,road_collision,63,5,69,43,0,0,1,0,59,Medium,synthetic_simulation
+SYN-00849,RK Beach,road_collision,54,5,69,31,1,1,1,0,100,Critical,synthetic_simulation
+SYN-00876,Maddilapalem,medical,46,1,48,9,0,0,0,0,31,Low,synthetic_simulation
+SYN-00903,Maddilapalem,medical,11,1,33,20,0,0,1,0,50,Medium,synthetic_simulation
+SYN-00905,Arilova,road_collision,72,2,73,4,1,0,0,0,76,High,synthetic_simulation
+SYN-00920,Rushikonda,minor_injury,79,1,38,55,0,0,0,0,51,Medium,synthetic_simulation
+SYN-00931,Gajuwaka,medical,7,1,0,20,0,0,0,0,16,Low,synthetic_simulation
+SYN-00938,RK Beach,medical,60,1,69,58,0,0,0,0,74,High,synthetic_simulation
+SYN-00939,Madhurawada,public_safety,11,2,13,30,0,0,0,0,29,Low,synthetic_simulation
+SYN-00942,Maddilapalem,road_collision,49,6,42,54,0,0,0,0,62,High,synthetic_simulation
+SYN-00994,NAD Junction,minor_injury,23,1,16,5,0,0,0,0,17,Low,synthetic_simulation
+SYN-01007,Rushikonda,medical,83,1,80,39,0,0,0,0,83,Critical,synthetic_simulation
+SYN-01012,NAD Junction,medical,67,1,69,23,0,0,0,0,60,High,synthetic_simulation
+SYN-01056,MVP Colony,medical,35,1,50,39,0,0,0,0,37,Low,synthetic_simulation
+SYN-01067,Gajuwaka,building_fire,54,8,75,27,1,1,0,0,85,Critical,synthetic_simulation
+SYN-01084,Rushikonda,public_safety,50,2,34,10,0,0,0,0,46,Medium,synthetic_simulation
+SYN-01089,Arilova,medical,55,1,35,1,0,0,1,0,31,Low,synthetic_simulation
+SYN-01092,Maddilapalem,road_collision,74,5,64,17,0,0,0,0,86,Critical,synthetic_simulation
+SYN-01099,Maddilapalem,minor_injury,20,1,25,50,0,0,0,0,25,Low,synthetic_simulation
+SYN-01102,Gajuwaka,road_collision,99,3,92,32,0,1,0,0,87,Critical,synthetic_simulation
+SYN-01121,Dwaraka Nagar,medical,4,1,20,49,0,0,0,0,27,Low,synthetic_simulation
+SYN-01122,Dwaraka Nagar,medical,71,1,74,46,0,0,0,0,58,Medium,synthetic_simulation
+SYN-01131,Arilova,medical,23,2,32,26,0,0,0,0,32,Low,synthetic_simulation
+SYN-01134,Madhurawada,minor_injury,3,1,0,15,0,0,1,0,10,Low,synthetic_simulation
+SYN-01161,Dwaraka Nagar,road_collision,52,5,45,14,1,0,0,0,59,Medium,synthetic_simulation
+SYN-01171,NAD Junction,medical,61,2,48,45,0,0,1,0,77,High,synthetic_simulation
+SYN-01172,NAD Junction,medical,49,1,48,28,0,0,0,0,45,Medium,synthetic_simulation
+SYN-01188,Maddilapalem,road_collision,36,6,49,15,0,0,1,0,54,Medium,synthetic_simulation
+SYN-01191,RK Beach,medical,48,1,50,58,0,0,0,0,54,Medium,synthetic_simulation
+SYN-01199,NAD Junction,minor_injury,47,1,0,19,0,0,0,0,29,Low,synthetic_simulation
+SYN-01208,MVP Colony,medical,50,2,35,57,0,0,0,0,65,High,synthetic_simulation
+SYN-01213,Maddilapalem,medical,10,1,43,18,0,0,0,0,21,Low,synthetic_simulation
+SYN-01218,Dwaraka Nagar,road_collision,26,3,37,6,0,0,0,0,46,Medium,synthetic_simulation
+SYN-01223,Dwaraka Nagar,traffic_obstruction,18,2,11,36,0,0,0,0,39,Low,synthetic_simulation
+SYN-01234,RK Beach,water_rescue,61,4,67,0,1,1,0,0,68,High,synthetic_simulation
+SYN-01250,Maddilapalem,medical,48,1,42,11,0,0,0,0,31,Low,synthetic_simulation
+SYN-01282,Arilova,building_fire,66,4,64,57,0,1,0,0,96,Critical,synthetic_simulation
+SYN-01292,Madhurawada,road_collision,66,3,78,34,1,0,0,0,100,Critical,synthetic_simulation
+SYN-01298,Dwaraka Nagar,road_collision,28,2,64,32,0,0,0,0,44,Medium,synthetic_simulation
+SYN-01314,Rushikonda,water_rescue,12,1,23,8,0,0,0,0,18,Low,synthetic_simulation
+SYN-01330,Gajuwaka,road_collision,78,1,66,5,1,0,0,0,65,High,synthetic_simulation
+SYN-01332,RK Beach,building_fire,81,7,70,60,1,1,0,0,94,Critical,synthetic_simulation
+SYN-01335,RK Beach,road_collision,57,3,56,53,0,0,1,0,73,High,synthetic_simulation
+SYN-01338,NAD Junction,medical,97,1,68,31,0,0,0,0,69,High,synthetic_simulation
+SYN-01356,Arilova,medical,63,1,33,56,0,0,0,0,42,Medium,synthetic_simulation
+SYN-01358,Gajuwaka,building_fire,28,5,75,29,0,1,0,0,69,High,synthetic_simulation
+SYN-01359,Arilova,medical,30,1,31,35,0,0,0,0,42,Medium,synthetic_simulation
+SYN-01386,MVP Colony,road_collision,79,6,76,51,0,0,0,0,95,Critical,synthetic_simulation
+SYN-01388,Gajuwaka,road_collision,33,4,48,17,0,0,0,0,35,Low,synthetic_simulation
+SYN-01389,NAD Junction,road_collision,19,2,42,15,1,0,0,0,25,Low,synthetic_simulation
+SYN-01390,MVP Colony,building_fire,34,3,42,50,1,1,0,0,53,Medium,synthetic_simulation
+SYN-01394,Rushikonda,building_fire,71,7,73,43,1,0,1,0,100,Critical,synthetic_simulation
+SYN-01403,Madhurawada,water_rescue,73,3,68,3,0,0,0,0,59,Medium,synthetic_simulation
+SYN-01413,Madhurawada,minor_injury,66,1,44,56,0,0,0,0,47,Medium,synthetic_simulation
+SYN-01416,NAD Junction,water_rescue,76,6,62,12,0,0,0,0,91,Critical,synthetic_simulation
+SYN-01421,Arilova,road_collision,73,8,89,15,1,0,1,0,82,Critical,synthetic_simulation
+SYN-01426,MVP Colony,minor_injury,0,1,29,53,0,0,0,0,14,Low,synthetic_simulation
+SYN-01441,Rushikonda,minor_injury,47,1,43,18,0,0,0,0,48,Medium,synthetic_simulation
+SYN-01451,Rushikonda,building_fire,66,5,62,21,0,1,0,0,74,High,synthetic_simulation
+SYN-01463,Dwaraka Nagar,road_collision,97,2,63,3,0,0,0,0,80,Critical,synthetic_simulation
+SYN-01471,Dwaraka Nagar,traffic_obstruction,0,1,19,13,0,0,0,0,14,Low,synthetic_simulation
+SYN-01479,Rushikonda,building_fire,45,4,28,6,0,0,0,0,46,Medium,synthetic_simulation
+SYN-01489,NAD Junction,road_collision,66,1,100,46,1,0,0,0,83,Critical,synthetic_simulation
+SYN-01506,Madhurawada,medical,23,1,29,37,0,0,0,0,43,Medium,synthetic_simulation
+SYN-01516,Maddilapalem,road_collision,16,1,31,28,1,0,1,0,25,Low,synthetic_simulation
+SYN-01517,Dwaraka Nagar,minor_injury,0,1,20,20,0,0,0,0,8,Low,synthetic_simulation
+SYN-01530,Rushikonda,building_fire,48,5,45,26,0,0,0,0,57,Medium,synthetic_simulation
+SYN-01531,Arilova,building_fire,50,3,33,12,1,1,0,0,35,Low,synthetic_simulation
+SYN-01535,RK Beach,building_fire,61,2,56,11,1,1,1,0,70,High,synthetic_simulation
+SYN-01547,Arilova,medical,72,2,85,42,0,0,0,0,81,Critical,synthetic_simulation
+SYN-01552,Maddilapalem,road_collision,76,1,65,59,0,0,0,0,67,High,synthetic_simulation
+SYN-01561,Maddilapalem,traffic_obstruction,2,1,53,49,0,0,0,0,17,Low,synthetic_simulation
+SYN-01565,Rushikonda,building_fire,64,6,44,36,0,1,1,0,84,Critical,synthetic_simulation
+SYN-01566,Arilova,medical,77,2,61,14,0,0,0,0,74,High,synthetic_simulation
+SYN-01585,Madhurawada,minor_injury,15,1,28,13,0,0,0,0,21,Low,synthetic_simulation
+SYN-01592,Dwaraka Nagar,traffic_obstruction,7,1,0,33,0,0,0,0,17,Low,synthetic_simulation
+SYN-01595,MVP Colony,water_rescue,53,2,50,42,0,0,0,0,49,Medium,synthetic_simulation
+SYN-01599,Rushikonda,public_safety,23,2,34,45,0,0,0,0,39,Low,synthetic_simulation
+SYN-01600,MVP Colony,traffic_obstruction,19,1,23,45,0,0,0,0,12,Low,synthetic_simulation
+SYN-01602,Rushikonda,water_rescue,42,4,27,24,1,0,0,0,44,Medium,synthetic_simulation
+SYN-01608,NAD Junction,medical,74,1,77,12,0,0,0,0,76,High,synthetic_simulation
+SYN-01617,MVP Colony,road_collision,69,1,62,44,1,0,0,0,59,Medium,synthetic_simulation
+SYN-01638,NAD Junction,road_collision,71,1,87,53,0,1,0,0,60,High,synthetic_simulation
+SYN-01645,Gajuwaka,public_safety,36,3,2,45,0,0,0,0,52,Medium,synthetic_simulation
+SYN-01647,Gajuwaka,building_fire,98,8,85,37,0,1,1,0,100,Critical,synthetic_simulation
+SYN-01704,Gajuwaka,medical,60,1,59,42,0,0,1,0,66,High,synthetic_simulation
+SYN-01706,Maddilapalem,road_collision,27,3,50,11,0,0,1,0,51,Medium,synthetic_simulation
+SYN-01739,Rushikonda,minor_injury,34,1,43,14,0,0,1,0,26,Low,synthetic_simulation
+SYN-01746,NAD Junction,medical,43,1,54,3,0,0,0,0,36,Low,synthetic_simulation
+SYN-01759,Maddilapalem,road_collision,86,2,52,37,0,0,0,0,71,High,synthetic_simulation
+SYN-01762,Maddilapalem,medical,24,3,67,52,0,0,0,0,49,Medium,synthetic_simulation
+SYN-01777,Maddilapalem,traffic_obstruction,26,3,16,30,0,0,0,0,37,Low,synthetic_simulation
+SYN-01779,Arilova,medical,11,1,29,17,0,0,0,0,23,Low,synthetic_simulation
+SYN-01824,RK Beach,water_rescue,56,2,68,33,0,0,0,0,62,High,synthetic_simulation
+SYN-01832,MVP Colony,minor_injury,55,1,53,21,0,0,0,0,37,Low,synthetic_simulation
+SYN-01853,NAD Junction,medical,53,1,61,53,0,0,1,0,42,Medium,synthetic_simulation
+SYN-01855,MVP Colony,building_fire,100,8,55,40,0,1,1,0,90,Critical,synthetic_simulation
+SYN-01856,MVP Colony,medical,16,3,22,5,0,0,0,0,48,Medium,synthetic_simulation
+SYN-01877,MVP Colony,minor_injury,6,1,42,28,0,0,0,0,0,Low,synthetic_simulation
+SYN-01890,Madhurawada,medical,32,1,25,33,0,0,0,0,24,Low,synthetic_simulation
+SYN-01896,Dwaraka Nagar,medical,37,1,59,44,0,0,1,0,55,Medium,synthetic_simulation
+SYN-01899,RK Beach,medical,77,1,64,47,0,0,1,0,82,Critical,synthetic_simulation
+SYN-01906,MVP Colony,traffic_obstruction,13,1,10,9,0,0,0,0,11,Low,synthetic_simulation
+SYN-01907,Gajuwaka,public_safety,50,2,4,41,0,0,0,0,37,Low,synthetic_simulation
+SYN-01911,Arilova,building_fire,71,5,90,37,0,0,0,0,61,High,synthetic_simulation
+SYN-01912,Rushikonda,minor_injury,30,1,54,33,0,0,0,0,21,Low,synthetic_simulation
+SYN-01915,Maddilapalem,medical,47,1,53,16,0,0,0,0,44,Medium,synthetic_simulation
+SYN-01925,Dwaraka Nagar,water_rescue,50,1,84,47,0,1,1,0,75,High,synthetic_simulation
+SYN-01940,Arilova,building_fire,57,5,80,22,1,1,0,0,86,Critical,synthetic_simulation
+SYN-01948,Arilova,building_fire,72,4,75,16,0,1,0,0,61,High,synthetic_simulation
+SYN-01949,RK Beach,medical,13,1,6,38,0,0,0,0,24,Low,synthetic_simulation
+SYN-01951,Dwaraka Nagar,building_fire,76,4,62,16,0,1,0,0,57,Medium,synthetic_simulation
+SYN-01953,Madhurawada,road_collision,56,6,32,40,0,0,1,0,55,Medium,synthetic_simulation
+SYN-01959,Dwaraka Nagar,minor_injury,59,1,34,50,0,0,1,0,59,Medium,synthetic_simulation
+SYN-01961,Arilova,building_fire,42,5,83,53,0,1,0,0,75,High,synthetic_simulation
+SYN-01972,Madhurawada,medical,59,1,69,31,0,1,0,0,97,Critical,synthetic_simulation
+SYN-01978,Gajuwaka,medical,31,1,31,41,0,0,0,0,44,Medium,synthetic_simulation
+SYN-01980,NAD Junction,building_fire,100,6,91,10,0,0,0,0,89,Critical,synthetic_simulation
+SYN-01984,RK Beach,public_safety,31,1,10,43,0,0,1,0,41,Medium,synthetic_simulation
+SYN-01995,NAD Junction,medical,5,1,3,23,0,0,0,0,15,Low,synthetic_simulation
+SYN-02013,NAD Junction,building_fire,20,5,29,10,0,0,0,0,44,Medium,synthetic_simulation
+SYN-02021,Rushikonda,road_collision,91,3,44,54,0,0,0,0,76,High,synthetic_simulation
+SYN-02029,Rushikonda,traffic_obstruction,16,1,0,56,0,0,1,0,20,Low,synthetic_simulation
+SYN-02042,RK Beach,traffic_obstruction,17,1,60,54,0,0,0,0,27,Low,synthetic_simulation
+SYN-02051,MVP Colony,minor_injury,16,2,0,26,0,0,0,0,25,Low,synthetic_simulation
+SYN-02060,MVP Colony,medical,41,1,53,29,0,0,0,0,48,Medium,synthetic_simulation
+SYN-02070,Dwaraka Nagar,medical,23,1,43,29,0,0,0,0,24,Low,synthetic_simulation
+SYN-02076,Gajuwaka,road_collision,50,3,62,18,1,0,0,0,65,High,synthetic_simulation
+SYN-02082,Maddilapalem,minor_injury,11,1,33,10,0,0,0,0,29,Low,synthetic_simulation
+SYN-02086,Maddilapalem,minor_injury,2,1,29,48,0,0,1,0,12,Low,synthetic_simulation
+SYN-02102,Dwaraka Nagar,medical,50,2,56,41,0,0,0,0,68,High,synthetic_simulation
+SYN-02110,Madhurawada,medical,31,1,3,38,0,0,0,0,22,Low,synthetic_simulation
+SYN-02133,Dwaraka Nagar,minor_injury,35,1,0,25,0,0,0,0,7,Low,synthetic_simulation
+SYN-02139,MVP Colony,water_rescue,66,1,47,5,1,1,0,0,69,High,synthetic_simulation
+SYN-02174,Maddilapalem,building_fire,34,6,61,23,0,1,0,0,62,High,synthetic_simulation
+SYN-02181,Rushikonda,road_collision,84,5,68,36,0,0,0,0,68,High,synthetic_simulation
+SYN-02207,MVP Colony,public_safety,41,1,0,2,0,0,0,0,17,Low,synthetic_simulation
+SYN-02210,Dwaraka Nagar,medical,58,1,41,14,0,0,0,0,46,Medium,synthetic_simulation
+SYN-02211,RK Beach,medical,41,1,41,45,0,0,1,0,44,Medium,synthetic_simulation
+SYN-02233,MVP Colony,road_collision,48,3,47,44,0,0,0,0,61,High,synthetic_simulation
+SYN-02253,MVP Colony,public_safety,47,4,27,23,0,0,0,0,49,Medium,synthetic_simulation
+SYN-02260,Rushikonda,medical,14,1,2,6,0,0,0,0,18,Low,synthetic_simulation
+SYN-02266,Madhurawada,road_collision,54,3,39,46,1,1,0,0,55,Medium,synthetic_simulation
+SYN-02269,Rushikonda,medical,40,1,25,42,0,0,1,0,38,Low,synthetic_simulation
+SYN-02296,Maddilapalem,water_rescue,85,3,91,52,1,1,0,0,96,Critical,synthetic_simulation
+SYN-02302,NAD Junction,building_fire,82,6,67,58,1,1,0,0,100,Critical,synthetic_simulation
+SYN-02321,RK Beach,medical,28,1,55,30,0,0,0,0,36,Low,synthetic_simulation
+SYN-02339,Madhurawada,road_collision,42,2,51,35,0,0,0,0,56,Medium,synthetic_simulation
+SYN-02362,Rushikonda,road_collision,44,3,64,16,0,0,0,0,53,Medium,synthetic_simulation
+SYN-02368,MVP Colony,public_safety,1,1,27,11,0,0,0,0,22,Low,synthetic_simulation
+SYN-02389,Arilova,medical,69,1,38,58,0,0,1,0,74,High,synthetic_simulation
+SYN-02404,Arilova,water_rescue,12,1,58,17,0,0,0,0,44,Medium,synthetic_simulation
+SYN-02407,Arilova,minor_injury,3,1,0,16,0,0,1,0,1,Low,synthetic_simulation
+SYN-02422,Maddilapalem,medical,24,1,15,46,0,0,0,0,22,Low,synthetic_simulation
+SYN-02436,Madhurawada,road_collision,62,2,75,4,0,0,0,0,58,Medium,synthetic_simulation
+SYN-02454,Madhurawada,medical,37,2,42,39,0,0,1,0,50,Medium,synthetic_simulation
+SYN-02467,Gajuwaka,road_collision,60,4,46,41,1,0,0,0,79,High,synthetic_simulation
+SYN-02474,Rushikonda,minor_injury,15,1,55,25,0,0,0,0,46,Medium,synthetic_simulation
+SYN-02481,MVP Colony,road_collision,71,3,55,11,0,0,1,0,70,High,synthetic_simulation
+SYN-02485,Arilova,minor_injury,61,1,63,14,0,1,0,0,60,High,synthetic_simulation
+SYN-02488,Arilova,traffic_obstruction,5,1,0,8,0,0,1,0,30,Low,synthetic_simulation
+SYN-02502,Dwaraka Nagar,road_collision,62,2,70,5,0,0,0,0,51,Medium,synthetic_simulation
+SYN-02513,MVP Colony,building_fire,39,6,49,1,0,1,1,0,55,Medium,synthetic_simulation
+SYN-02519,Arilova,building_fire,46,3,67,34,0,1,1,0,76,High,synthetic_simulation
+SYN-02539,Arilova,water_rescue,75,2,97,0,0,0,0,0,69,High,synthetic_simulation
+SYN-02543,Gajuwaka,road_collision,17,5,53,8,0,0,0,0,33,Low,synthetic_simulation
+SYN-02546,Arilova,building_fire,65,9,25,59,0,1,0,0,72,High,synthetic_simulation
+SYN-02547,Arilova,medical,68,1,68,13,0,0,0,0,77,High,synthetic_simulation
+SYN-02555,Gajuwaka,traffic_obstruction,0,1,0,48,0,0,0,0,9,Low,synthetic_simulation
+SYN-02565,Rushikonda,road_collision,85,1,76,3,1,0,1,0,80,Critical,synthetic_simulation
+SYN-02577,MVP Colony,public_safety,11,2,0,28,0,0,0,0,5,Low,synthetic_simulation
+SYN-02581,RK Beach,public_safety,74,2,58,46,0,0,0,0,56,Medium,synthetic_simulation
+SYN-02593,Dwaraka Nagar,medical,70,3,83,29,0,0,0,0,88,Critical,synthetic_simulation
+SYN-02605,Madhurawada,building_fire,57,6,40,29,1,1,0,0,75,High,synthetic_simulation
+SYN-02609,Maddilapalem,traffic_obstruction,26,2,29,3,0,0,0,0,28,Low,synthetic_simulation
+SYN-02610,MVP Colony,building_fire,67,8,49,14,0,1,0,0,65,High,synthetic_simulation
+SYN-02614,Gajuwaka,minor_injury,54,2,17,8,0,0,0,0,23,Low,synthetic_simulation
+SYN-02625,MVP Colony,medical,71,1,45,19,0,0,1,0,51,Medium,synthetic_simulation
+SYN-02644,Maddilapalem,minor_injury,29,2,27,43,0,0,0,0,38,Low,synthetic_simulation
+SYN-02645,Arilova,road_collision,38,3,38,37,0,0,0,0,34,Low,synthetic_simulation
+SYN-02649,Rushikonda,medical,85,1,62,16,0,0,1,0,84,Critical,synthetic_simulation
+SYN-02657,Dwaraka Nagar,public_safety,52,3,68,56,0,0,0,0,66,High,synthetic_simulation
+SYN-02658,Dwaraka Nagar,water_rescue,27,1,30,3,0,0,0,0,26,Low,synthetic_simulation
+SYN-02668,Gajuwaka,building_fire,40,2,45,26,0,0,0,0,24,Low,synthetic_simulation
+SYN-02685,MVP Colony,medical,21,1,50,57,0,0,0,0,34,Low,synthetic_simulation
+SYN-02691,Madhurawada,road_collision,63,2,63,59,1,0,1,0,89,Critical,synthetic_simulation
+SYN-02694,Arilova,building_fire,64,10,74,46,0,0,0,0,87,Critical,synthetic_simulation
+SYN-02695,Maddilapalem,public_safety,23,1,48,35,0,0,1,0,24,Low,synthetic_simulation
+SYN-02700,Madhurawada,medical,32,2,48,59,0,1,0,0,48,Medium,synthetic_simulation
+SYN-02709,Dwaraka Nagar,public_safety,64,3,59,56,0,0,1,0,71,High,synthetic_simulation
+SYN-02712,Madhurawada,road_collision,20,3,41,44,0,0,0,0,64,High,synthetic_simulation
+SYN-02728,Arilova,public_safety,19,1,26,18,0,0,0,0,33,Low,synthetic_simulation
+SYN-02744,Arilova,minor_injury,18,1,6,60,0,0,0,0,31,Low,synthetic_simulation
+SYN-02783,Dwaraka Nagar,medical,64,1,54,54,0,0,0,0,46,Medium,synthetic_simulation
+SYN-02815,Rushikonda,water_rescue,27,2,34,42,0,0,0,0,39,Low,synthetic_simulation
+SYN-02819,NAD Junction,medical,78,2,61,37,0,0,0,0,74,High,synthetic_simulation
+SYN-02828,Madhurawada,medical,50,1,45,1,0,0,0,0,44,Medium,synthetic_simulation
+SYN-02859,Madhurawada,medical,84,1,62,1,0,0,0,0,55,Medium,synthetic_simulation
+SYN-02860,RK Beach,minor_injury,22,1,24,35,0,0,0,0,15,Low,synthetic_simulation
+SYN-02865,MVP Colony,traffic_obstruction,36,1,36,23,0,0,0,0,33,Low,synthetic_simulation
+SYN-02889,Maddilapalem,road_collision,65,5,46,24,0,0,0,0,75,High,synthetic_simulation
+SYN-02911,Madhurawada,road_collision,68,3,49,45,1,0,1,0,71,High,synthetic_simulation
+SYN-02918,NAD Junction,medical,8,1,32,11,0,0,0,0,18,Low,synthetic_simulation
+SYN-02920,MVP Colony,medical,64,1,69,45,0,0,0,0,76,High,synthetic_simulation
+SYN-02921,Rushikonda,medical,63,1,15,14,0,0,0,0,44,Medium,synthetic_simulation
+SYN-02939,MVP Colony,medical,58,1,51,45,0,0,0,0,55,Medium,synthetic_simulation
+SYN-02965,Rushikonda,minor_injury,47,1,55,49,0,1,0,0,55,Medium,synthetic_simulation
+SYN-02969,Madhurawada,building_fire,75,7,83,30,0,1,0,0,86,Critical,synthetic_simulation
+SYN-02973,Gajuwaka,traffic_obstruction,37,2,8,57,0,0,0,0,46,Medium,synthetic_simulation
+SYN-02989,NAD Junction,traffic_obstruction,40,3,60,55,0,0,1,0,50,Medium,synthetic_simulation
+SYN-02991,Madhurawada,minor_injury,8,1,25,12,0,0,0,0,14,Low,synthetic_simulation
+SYN-02993,Dwaraka Nagar,road_collision,45,3,44,8,0,0,0,0,28,Low,synthetic_simulation
+SYN-03006,Maddilapalem,road_collision,34,3,52,60,0,0,1,0,52,Medium,synthetic_simulation
+SYN-03012,MVP Colony,water_rescue,68,6,51,52,0,1,0,0,68,High,synthetic_simulation
+SYN-03021,MVP Colony,public_safety,30,2,4,25,0,0,0,0,44,Medium,synthetic_simulation
+SYN-03029,Maddilapalem,medical,30,1,20,17,0,0,0,0,15,Low,synthetic_simulation
+SYN-03031,NAD Junction,building_fire,38,1,38,26,0,0,0,0,23,Low,synthetic_simulation
+SYN-03051,Rushikonda,medical,37,1,69,6,0,0,0,0,34,Low,synthetic_simulation
+SYN-03064,Maddilapalem,medical,87,1,52,17,0,0,1,0,68,High,synthetic_simulation
+SYN-03074,Maddilapalem,water_rescue,67,2,84,23,0,1,0,0,69,High,synthetic_simulation
+SYN-03098,Madhurawada,road_collision,45,3,18,46,0,0,0,0,46,Medium,synthetic_simulation
+SYN-03104,Maddilapalem,building_fire,0,2,35,15,0,0,0,0,26,Low,synthetic_simulation
+SYN-03112,Arilova,road_collision,62,4,75,8,1,0,0,1,100,Critical,synthetic_simulation
+SYN-03113,MVP Colony,minor_injury,3,1,0,3,0,0,0,0,16,Low,synthetic_simulation
+SYN-03128,Rushikonda,minor_injury,43,1,65,27,0,0,0,0,55,Medium,synthetic_simulation
+SYN-03138,Dwaraka Nagar,medical,84,2,73,57,0,0,0,1,100,Critical,synthetic_simulation
+SYN-03150,RK Beach,public_safety,22,3,25,27,0,0,0,0,55,Medium,synthetic_simulation
+SYN-03172,RK Beach,building_fire,16,6,57,11,0,0,0,0,52,Medium,synthetic_simulation
+SYN-03176,NAD Junction,road_collision,37,2,31,59,0,0,0,0,44,Medium,synthetic_simulation
+SYN-03177,Dwaraka Nagar,medical,59,1,73,6,0,0,0,0,59,Medium,synthetic_simulation
+SYN-03183,MVP Colony,medical,72,2,77,13,0,0,0,0,75,High,synthetic_simulation
+SYN-03184,MVP Colony,traffic_obstruction,66,1,73,7,0,0,0,0,53,Medium,synthetic_simulation
+SYN-03185,Rushikonda,building_fire,62,6,53,42,0,1,0,0,74,High,synthetic_simulation
+SYN-03196,Rushikonda,medical,39,3,62,14,0,0,0,0,63,High,synthetic_simulation
+SYN-03201,Rushikonda,minor_injury,36,1,64,38,0,0,0,0,26,Low,synthetic_simulation
+SYN-03214,Madhurawada,medical,21,1,7,43,0,0,0,0,32,Low,synthetic_simulation
+SYN-03227,Maddilapalem,building_fire,100,9,82,33,0,0,1,0,100,Critical,synthetic_simulation
+SYN-03252,RK Beach,road_collision,67,4,24,7,1,0,0,0,61,High,synthetic_simulation
+SYN-03265,RK Beach,building_fire,29,8,36,47,0,0,1,0,57,Medium,synthetic_simulation
+SYN-03285,Dwaraka Nagar,building_fire,79,6,52,54,0,0,1,0,98,Critical,synthetic_simulation
+SYN-03286,Maddilapalem,building_fire,36,1,13,36,0,1,0,0,33,Low,synthetic_simulation
+SYN-03302,Gajuwaka,building_fire,47,8,75,4,1,1,0,0,96,Critical,synthetic_simulation
+SYN-03303,Dwaraka Nagar,traffic_obstruction,20,1,49,41,0,0,0,0,42,Medium,synthetic_simulation
+SYN-03312,Madhurawada,road_collision,54,3,58,50,0,0,0,0,44,Medium,synthetic_simulation
+SYN-03319,Rushikonda,minor_injury,31,2,0,26,0,1,0,0,24,Low,synthetic_simulation
+SYN-03321,Arilova,public_safety,6,1,6,31,0,0,0,0,8,Low,synthetic_simulation
+SYN-03326,Dwaraka Nagar,road_collision,27,3,48,48,0,0,0,0,25,Low,synthetic_simulation
+SYN-03332,MVP Colony,medical,0,1,0,60,0,0,0,0,18,Low,synthetic_simulation
+SYN-03340,MVP Colony,medical,63,1,64,19,0,0,0,0,34,Low,synthetic_simulation
+SYN-03349,NAD Junction,medical,55,1,83,14,0,0,0,0,54,Medium,synthetic_simulation
+SYN-03362,Madhurawada,traffic_obstruction,18,1,3,16,0,0,0,0,17,Low,synthetic_simulation
+SYN-03384,Maddilapalem,medical,69,1,45,18,0,0,0,0,76,High,synthetic_simulation
+SYN-03397,Maddilapalem,road_collision,47,2,49,20,0,1,0,0,71,High,synthetic_simulation
+SYN-03407,NAD Junction,traffic_obstruction,0,2,38,35,1,0,0,0,20,Low,synthetic_simulation
+SYN-03415,Madhurawada,road_collision,84,3,59,46,1,0,1,0,95,Critical,synthetic_simulation
+SYN-03424,NAD Junction,road_collision,22,3,56,39,0,0,0,0,41,Medium,synthetic_simulation
+SYN-03426,Maddilapalem,medical,66,1,73,46,0,0,0,0,57,Medium,synthetic_simulation
+SYN-03431,MVP Colony,medical,64,1,66,25,0,0,1,0,75,High,synthetic_simulation
+SYN-03434,Maddilapalem,minor_injury,10,1,28,50,0,0,0,0,13,Low,synthetic_simulation
+SYN-03435,RK Beach,medical,71,1,65,57,0,0,0,0,67,High,synthetic_simulation
+SYN-03443,Rushikonda,medical,46,1,46,3,0,0,1,0,55,Medium,synthetic_simulation
+SYN-03466,NAD Junction,medical,0,1,33,41,0,0,0,0,34,Low,synthetic_simulation
+SYN-03469,Arilova,water_rescue,33,3,17,35,1,1,0,0,33,Low,synthetic_simulation
+SYN-03503,Madhurawada,minor_injury,16,1,17,21,0,0,0,0,9,Low,synthetic_simulation
+SYN-03550,RK Beach,building_fire,66,6,63,29,1,1,0,0,88,Critical,synthetic_simulation
+SYN-03575,RK Beach,public_safety,40,1,28,9,0,0,0,0,33,Low,synthetic_simulation
+SYN-03581,NAD Junction,minor_injury,6,1,20,52,0,0,0,0,27,Low,synthetic_simulation
+SYN-03582,Rushikonda,road_collision,65,3,88,12,0,0,0,0,72,High,synthetic_simulation
+SYN-03598,Dwaraka Nagar,minor_injury,0,1,52,30,0,0,0,0,12,Low,synthetic_simulation
+SYN-03610,Gajuwaka,traffic_obstruction,0,1,0,21,0,0,0,0,4,Low,synthetic_simulation
+SYN-03615,Dwaraka Nagar,water_rescue,36,3,55,33,1,0,0,0,74,High,synthetic_simulation
+SYN-03638,Maddilapalem,medical,55,1,46,15,0,0,0,0,50,Medium,synthetic_simulation
+SYN-03640,NAD Junction,medical,37,1,64,51,0,0,1,0,52,Medium,synthetic_simulation
+SYN-03660,Dwaraka Nagar,public_safety,42,2,53,54,0,0,1,0,36,Low,synthetic_simulation
+SYN-03670,Maddilapalem,minor_injury,50,1,38,57,0,0,1,0,37,Low,synthetic_simulation
+SYN-03707,Rushikonda,road_collision,85,5,85,54,1,0,0,0,77,High,synthetic_simulation
+SYN-03726,RK Beach,building_fire,49,6,46,0,0,0,1,0,60,High,synthetic_simulation
+SYN-03731,Madhurawada,water_rescue,61,3,50,43,0,0,0,0,74,High,synthetic_simulation
+SYN-03736,Arilova,medical,19,1,41,20,0,0,0,0,21,Low,synthetic_simulation
+SYN-03751,NAD Junction,minor_injury,45,2,56,49,0,0,0,0,43,Medium,synthetic_simulation
+SYN-03760,Arilova,public_safety,0,1,21,18,0,0,1,0,6,Low,synthetic_simulation
+SYN-03773,Madhurawada,medical,68,2,57,21,0,0,1,0,87,Critical,synthetic_simulation
+SYN-03796,Madhurawada,road_collision,56,2,61,29,0,0,0,0,69,High,synthetic_simulation
+SYN-03815,MVP Colony,medical,49,2,40,35,0,0,0,0,52,Medium,synthetic_simulation
+SYN-03819,Arilova,medical,37,2,68,49,0,0,0,0,55,Medium,synthetic_simulation
+SYN-03830,Rushikonda,medical,23,1,12,22,0,0,0,0,42,Medium,synthetic_simulation
+SYN-03835,MVP Colony,road_collision,31,1,72,19,0,0,0,0,41,Medium,synthetic_simulation
+SYN-03843,Maddilapalem,road_collision,66,4,57,14,1,0,0,0,75,High,synthetic_simulation
+SYN-03844,MVP Colony,building_fire,73,7,73,13,0,0,1,0,88,Critical,synthetic_simulation
+SYN-03854,MVP Colony,public_safety,0,5,28,0,0,0,0,0,13,Low,synthetic_simulation
+SYN-03883,Rushikonda,building_fire,60,4,23,43,1,1,0,0,53,Medium,synthetic_simulation
+SYN-03893,Arilova,medical,26,1,37,8,0,0,0,0,35,Low,synthetic_simulation
+SYN-03895,MVP Colony,minor_injury,64,1,52,41,1,0,0,0,60,High,synthetic_simulation
+SYN-03900,NAD Junction,building_fire,100,9,100,37,1,1,1,0,100,Critical,synthetic_simulation
+SYN-03930,Dwaraka Nagar,water_rescue,41,3,85,29,1,0,0,0,82,Critical,synthetic_simulation
+SYN-03946,Gajuwaka,road_collision,58,4,60,47,0,1,0,0,79,High,synthetic_simulation
+SYN-03951,Dwaraka Nagar,road_collision,55,3,57,27,0,0,0,0,61,High,synthetic_simulation
+SYN-03957,Dwaraka Nagar,medical,31,2,41,57,0,0,0,0,43,Medium,synthetic_simulation
+SYN-03963,Dwaraka Nagar,building_fire,100,8,90,3,0,1,0,0,100,Critical,synthetic_simulation
+SYN-03964,Arilova,building_fire,45,6,66,60,0,0,1,0,73,High,synthetic_simulation
+SYN-04003,NAD Junction,water_rescue,69,4,49,4,0,0,0,0,80,Critical,synthetic_simulation
+SYN-04023,RK Beach,medical,64,2,69,46,0,1,1,0,93,Critical,synthetic_simulation
+SYN-04030,Maddilapalem,medical,43,1,31,30,0,1,0,0,43,Medium,synthetic_simulation
+SYN-04037,Arilova,water_rescue,65,1,49,29,1,1,1,0,63,High,synthetic_simulation
+SYN-04057,RK Beach,medical,64,1,68,9,0,0,0,0,64,High,synthetic_simulation
+SYN-04076,Gajuwaka,road_collision,67,3,40,35,0,0,0,0,62,High,synthetic_simulation
+SYN-04092,MVP Colony,road_collision,74,1,39,18,1,0,0,0,63,High,synthetic_simulation
+SYN-04099,RK Beach,road_collision,60,3,41,28,0,1,0,0,67,High,synthetic_simulation
+SYN-04126,Madhurawada,minor_injury,10,1,13,28,0,0,0,0,26,Low,synthetic_simulation
+SYN-04134,Madhurawada,road_collision,69,6,84,0,1,0,0,0,90,Critical,synthetic_simulation
+SYN-04138,Madhurawada,water_rescue,66,4,35,29,0,1,0,0,69,High,synthetic_simulation
+SYN-04139,Gajuwaka,medical,43,2,37,38,0,0,1,0,65,High,synthetic_simulation
+SYN-04140,Dwaraka Nagar,road_collision,64,4,72,55,0,1,0,0,76,High,synthetic_simulation
+SYN-04141,Maddilapalem,building_fire,38,3,51,26,0,0,1,0,54,Medium,synthetic_simulation
+SYN-04144,NAD Junction,minor_injury,13,2,32,15,0,0,0,0,24,Low,synthetic_simulation
+SYN-04163,Madhurawada,water_rescue,48,2,70,53,0,0,0,0,81,Critical,synthetic_simulation
+SYN-04167,Gajuwaka,traffic_obstruction,0,1,24,10,0,0,0,0,7,Low,synthetic_simulation
+SYN-04171,Madhurawada,water_rescue,53,2,62,20,0,0,0,0,44,Medium,synthetic_simulation
+SYN-04178,Dwaraka Nagar,traffic_obstruction,59,1,53,51,0,0,0,0,39,Low,synthetic_simulation
+SYN-04189,Madhurawada,road_collision,71,3,78,42,0,0,0,0,72,High,synthetic_simulation
+SYN-04206,NAD Junction,road_collision,56,7,74,43,1,0,1,0,85,Critical,synthetic_simulation
+SYN-04212,Dwaraka Nagar,medical,41,1,47,37,0,0,1,0,69,High,synthetic_simulation
+SYN-04220,Madhurawada,minor_injury,19,1,3,7,0,0,0,0,24,Low,synthetic_simulation
+SYN-04252,Dwaraka Nagar,medical,31,1,36,34,0,0,1,0,23,Low,synthetic_simulation
+SYN-04253,NAD Junction,traffic_obstruction,35,3,8,21,0,0,0,0,31,Low,synthetic_simulation
+SYN-04261,NAD Junction,water_rescue,63,3,69,5,1,1,1,0,100,Critical,synthetic_simulation
+SYN-04269,Rushikonda,medical,71,1,57,60,0,0,0,0,60,High,synthetic_simulation
+SYN-04284,NAD Junction,road_collision,30,2,34,44,0,0,0,0,42,Medium,synthetic_simulation
+SYN-04288,Arilova,medical,57,3,51,29,0,0,1,0,75,High,synthetic_simulation
+SYN-04297,MVP Colony,medical,50,1,43,16,0,0,0,0,57,Medium,synthetic_simulation
+SYN-04316,RK Beach,building_fire,73,5,67,36,0,1,1,0,78,High,synthetic_simulation
+SYN-04324,MVP Colony,road_collision,48,3,55,56,0,1,0,0,57,Medium,synthetic_simulation
+SYN-04329,Gajuwaka,building_fire,71,4,76,51,0,0,1,0,76,High,synthetic_simulation
+SYN-04338,Dwaraka Nagar,public_safety,19,2,6,23,0,0,0,0,26,Low,synthetic_simulation
+SYN-04341,Madhurawada,water_rescue,19,1,40,49,0,0,0,0,41,Medium,synthetic_simulation
+SYN-04351,Dwaraka Nagar,medical,69,2,69,18,0,0,0,0,56,Medium,synthetic_simulation
+SYN-04365,Arilova,medical,75,1,55,48,0,0,0,0,61,High,synthetic_simulation
+SYN-04367,MVP Colony,medical,7,1,63,3,0,0,0,0,12,Low,synthetic_simulation
+SYN-04380,RK Beach,public_safety,0,3,0,35,0,0,0,0,19,Low,synthetic_simulation
+SYN-04382,Gajuwaka,road_collision,37,2,0,60,0,0,0,0,36,Low,synthetic_simulation
+SYN-04383,Maddilapalem,traffic_obstruction,2,1,0,30,0,0,0,0,3,Low,synthetic_simulation
+SYN-04386,NAD Junction,building_fire,75,3,63,50,1,0,0,0,81,Critical,synthetic_simulation
+SYN-04391,Rushikonda,road_collision,49,1,57,10,0,0,1,0,60,High,synthetic_simulation
+SYN-04404,Dwaraka Nagar,road_collision,54,1,55,49,1,0,0,0,61,High,synthetic_simulation
+SYN-04420,Rushikonda,medical,68,1,64,49,0,0,0,0,64,High,synthetic_simulation
+SYN-04453,RK Beach,minor_injury,9,1,8,45,0,0,0,0,32,Low,synthetic_simulation
+SYN-04464,Rushikonda,traffic_obstruction,17,1,2,54,0,0,0,0,21,Low,synthetic_simulation
+SYN-04473,Gajuwaka,traffic_obstruction,26,2,42,11,0,0,0,0,26,Low,synthetic_simulation
+SYN-04475,Rushikonda,minor_injury,36,2,32,46,0,0,0,0,38,Low,synthetic_simulation
+SYN-04476,Maddilapalem,building_fire,52,4,89,16,0,0,0,0,67,High,synthetic_simulation
+SYN-04481,NAD Junction,road_collision,60,1,65,24,1,1,0,0,48,Medium,synthetic_simulation
+SYN-04483,Dwaraka Nagar,medical,0,1,57,32,0,0,0,0,23,Low,synthetic_simulation
+SYN-04540,Rushikonda,medical,72,2,71,37,0,1,0,0,86,Critical,synthetic_simulation
+SYN-04568,Rushikonda,medical,45,1,69,59,0,0,0,0,41,Medium,synthetic_simulation
+SYN-04573,MVP Colony,medical,30,1,39,52,0,0,0,0,34,Low,synthetic_simulation
+SYN-04579,Rushikonda,medical,6,1,0,51,0,0,0,0,22,Low,synthetic_simulation
+SYN-04605,Dwaraka Nagar,medical,89,2,65,46,0,1,0,0,90,Critical,synthetic_simulation
+SYN-04617,Arilova,water_rescue,47,3,57,20,1,0,0,0,68,High,synthetic_simulation
+SYN-04620,RK Beach,medical,58,1,52,55,0,0,0,0,50,Medium,synthetic_simulation
+SYN-04626,Madhurawada,road_collision,42,2,82,60,0,0,0,0,57,Medium,synthetic_simulation
+SYN-04641,Madhurawada,water_rescue,75,4,95,19,0,0,0,0,84,Critical,synthetic_simulation
+SYN-04651,Dwaraka Nagar,minor_injury,0,1,0,17,0,0,0,0,11,Low,synthetic_simulation
+SYN-04660,Maddilapalem,road_collision,35,2,41,51,0,0,0,0,58,Medium,synthetic_simulation
+SYN-04666,Maddilapalem,medical,39,1,73,16,0,0,0,0,30,Low,synthetic_simulation
+SYN-04671,RK Beach,water_rescue,85,2,66,33,0,1,1,0,96,Critical,synthetic_simulation
+SYN-04680,Rushikonda,public_safety,31,2,37,51,0,0,0,0,20,Low,synthetic_simulation
+SYN-04686,Arilova,medical,53,2,70,25,0,0,0,0,53,Medium,synthetic_simulation
+SYN-04691,Rushikonda,public_safety,9,3,26,38,0,0,0,0,37,Low,synthetic_simulation
+SYN-04694,Madhurawada,road_collision,8,2,31,59,0,0,0,0,22,Low,synthetic_simulation
+SYN-04706,MVP Colony,medical,7,1,9,55,0,0,0,0,20,Low,synthetic_simulation
+SYN-04707,Arilova,road_collision,85,2,34,4,0,1,0,0,74,High,synthetic_simulation
+SYN-04712,Gajuwaka,road_collision,38,6,84,21,0,0,0,0,64,High,synthetic_simulation
+SYN-04735,Rushikonda,building_fire,55,8,59,2,0,1,0,0,76,High,synthetic_simulation
+SYN-04778,Maddilapalem,water_rescue,38,1,53,4,0,0,1,0,36,Low,synthetic_simulation
+SYN-04789,Rushikonda,minor_injury,33,1,42,36,0,0,0,0,25,Low,synthetic_simulation
+SYN-04796,Dwaraka Nagar,road_collision,43,7,24,36,0,0,0,0,88,Critical,synthetic_simulation
+SYN-04802,Madhurawada,minor_injury,28,1,40,14,0,0,0,0,33,Low,synthetic_simulation
+SYN-04818,Gajuwaka,water_rescue,63,4,100,58,0,0,1,0,76,High,synthetic_simulation
+SYN-04823,Arilova,water_rescue,74,1,73,34,0,0,0,0,64,High,synthetic_simulation
+SYN-04825,Arilova,medical,39,2,41,54,0,0,1,0,58,Medium,synthetic_simulation
+SYN-04834,Dwaraka Nagar,medical,46,1,64,19,0,0,0,0,43,Medium,synthetic_simulation
+SYN-04859,Madhurawada,public_safety,30,1,63,28,0,0,0,0,34,Low,synthetic_simulation
+SYN-04862,NAD Junction,medical,77,1,76,12,0,0,0,0,78,High,synthetic_simulation
+SYN-04867,NAD Junction,road_collision,33,1,26,60,0,0,0,0,33,Low,synthetic_simulation
+SYN-04877,Gajuwaka,building_fire,46,5,60,41,0,1,1,0,73,High,synthetic_simulation
+SYN-04894,Madhurawada,building_fire,97,8,83,48,0,1,0,1,100,Critical,synthetic_simulation
+SYN-04895,Arilova,building_fire,95,6,62,18,1,1,0,0,95,Critical,synthetic_simulation
+SYN-04903,NAD Junction,road_collision,75,2,71,8,0,0,0,0,80,Critical,synthetic_simulation
+SYN-04917,Arilova,road_collision,50,3,31,11,0,0,0,0,55,Medium,synthetic_simulation
+SYN-04919,Arilova,road_collision,31,4,47,10,1,0,0,0,49,Medium,synthetic_simulation
+SYN-04931,Madhurawada,water_rescue,15,1,31,34,0,0,0,0,29,Low,synthetic_simulation
+SYN-04939,Arilova,traffic_obstruction,0,2,3,56,0,0,0,0,23,Low,synthetic_simulation
+SYN-04969,MVP Colony,medical,92,1,77,56,0,0,0,0,60,High,synthetic_simulation
+SYN-04990,Gajuwaka,medical,58,1,50,2,0,0,0,0,36,Low,synthetic_simulation
+SYN-04994,Dwaraka Nagar,water_rescue,25,1,42,24,1,1,1,0,29,Low,synthetic_simulation
+SYN-05010,NAD Junction,traffic_obstruction,30,1,62,59,0,0,0,0,47,Medium,synthetic_simulation
+SYN-05022,RK Beach,medical,100,1,66,45,0,0,0,1,99,Critical,synthetic_simulation
+SYN-05024,Arilova,medical,45,1,64,36,0,0,1,0,58,Medium,synthetic_simulation
+SYN-05046,Gajuwaka,medical,16,2,24,22,0,0,0,0,22,Low,synthetic_simulation
+SYN-05049,NAD Junction,road_collision,79,5,83,14,0,0,0,0,95,Critical,synthetic_simulation
+SYN-05053,NAD Junction,road_collision,25,3,25,54,0,0,0,0,37,Low,synthetic_simulation
+SYN-05075,Rushikonda,medical,85,1,65,50,0,0,0,0,78,High,synthetic_simulation
+SYN-05083,Dwaraka Nagar,public_safety,41,4,60,14,0,0,1,0,55,Medium,synthetic_simulation
+SYN-05085,Maddilapalem,medical,58,2,57,13,0,1,0,0,55,Medium,synthetic_simulation
+SYN-05086,Dwaraka Nagar,minor_injury,1,1,4,36,0,0,0,0,9,Low,synthetic_simulation
+SYN-05096,Rushikonda,medical,13,1,31,42,0,0,0,0,29,Low,synthetic_simulation
+SYN-05098,Rushikonda,road_collision,40,4,24,40,0,1,0,0,58,Medium,synthetic_simulation
+SYN-05106,Arilova,water_rescue,97,3,91,21,0,1,0,1,100,Critical,synthetic_simulation
+SYN-05122,Rushikonda,medical,85,1,87,54,0,0,0,1,89,Critical,synthetic_simulation
+SYN-05133,Dwaraka Nagar,road_collision,60,7,60,28,0,0,0,0,61,High,synthetic_simulation
+SYN-05135,Rushikonda,medical,15,1,35,31,0,0,0,0,29,Low,synthetic_simulation
+SYN-05139,Rushikonda,building_fire,57,10,38,2,0,0,0,0,56,Medium,synthetic_simulation
+SYN-05145,Madhurawada,minor_injury,0,1,0,29,0,0,1,0,8,Low,synthetic_simulation
+SYN-05162,MVP Colony,minor_injury,46,1,21,60,0,0,0,0,47,Medium,synthetic_simulation
+SYN-05177,Maddilapalem,building_fire,75,5,57,13,0,1,0,0,60,High,synthetic_simulation
+SYN-05202,Arilova,public_safety,2,2,41,4,0,0,0,0,30,Low,synthetic_simulation
+SYN-05226,MVP Colony,road_collision,17,4,43,11,0,0,1,0,55,Medium,synthetic_simulation
+SYN-05230,Gajuwaka,minor_injury,17,1,7,38,0,0,0,0,18,Low,synthetic_simulation
+SYN-05231,NAD Junction,building_fire,89,9,46,34,1,1,0,0,100,Critical,synthetic_simulation
+SYN-05233,Rushikonda,building_fire,54,6,46,50,0,1,0,0,76,High,synthetic_simulation
+SYN-05234,Gajuwaka,building_fire,70,6,92,51,0,1,1,0,91,Critical,synthetic_simulation
+SYN-05252,Arilova,traffic_obstruction,37,2,35,52,0,1,0,0,42,Medium,synthetic_simulation
+SYN-05256,NAD Junction,building_fire,4,6,50,39,0,1,0,0,55,Medium,synthetic_simulation
+SYN-05281,MVP Colony,road_collision,100,7,46,51,0,0,0,0,85,Critical,synthetic_simulation
+SYN-05282,NAD Junction,road_collision,27,5,55,39,1,0,0,0,65,High,synthetic_simulation
+SYN-05288,MVP Colony,minor_injury,38,1,65,1,0,0,0,0,45,Medium,synthetic_simulation
+SYN-05308,RK Beach,medical,75,1,43,55,0,0,0,0,53,Medium,synthetic_simulation
+SYN-05328,Arilova,building_fire,78,7,98,4,0,0,0,0,83,Critical,synthetic_simulation
+SYN-05343,Rushikonda,building_fire,41,6,72,59,0,0,1,0,61,High,synthetic_simulation
+SYN-05348,Madhurawada,public_safety,24,2,40,46,0,0,0,0,34,Low,synthetic_simulation
+SYN-05375,Dwaraka Nagar,medical,39,1,71,58,0,0,0,0,68,High,synthetic_simulation
+SYN-05401,Arilova,minor_injury,25,1,54,23,0,0,0,0,28,Low,synthetic_simulation
+SYN-05411,NAD Junction,road_collision,57,3,39,58,0,0,0,0,56,Medium,synthetic_simulation
+SYN-05412,Dwaraka Nagar,medical,89,2,72,19,0,0,0,0,79,High,synthetic_simulation
+SYN-05422,RK Beach,medical,0,1,51,3,0,0,0,0,31,Low,synthetic_simulation
+SYN-05440,MVP Colony,medical,46,1,71,23,0,0,0,0,44,Medium,synthetic_simulation
+SYN-05452,RK Beach,medical,51,1,38,30,0,0,0,0,59,Medium,synthetic_simulation
+SYN-05457,Gajuwaka,medical,51,1,51,40,0,0,1,0,56,Medium,synthetic_simulation
+SYN-05463,RK Beach,minor_injury,0,1,0,36,0,0,0,0,8,Low,synthetic_simulation
+SYN-05474,Maddilapalem,medical,83,1,67,43,0,0,1,0,86,Critical,synthetic_simulation
+SYN-05492,Arilova,traffic_obstruction,17,1,36,45,0,0,0,0,13,Low,synthetic_simulation
+SYN-05501,MVP Colony,public_safety,42,3,32,12,0,0,0,0,43,Medium,synthetic_simulation
+SYN-05509,Arilova,building_fire,60,2,73,28,0,1,0,0,63,High,synthetic_simulation
+SYN-05521,Dwaraka Nagar,medical,53,1,81,59,0,0,0,0,58,Medium,synthetic_simulation
+SYN-05524,NAD Junction,public_safety,26,2,47,1,0,0,0,0,25,Low,synthetic_simulation
+SYN-05534,Madhurawada,road_collision,24,6,16,8,0,0,0,0,52,Medium,synthetic_simulation
+SYN-05537,MVP Colony,medical,62,1,56,3,0,0,0,0,61,High,synthetic_simulation
+SYN-05540,Gajuwaka,medical,35,1,52,8,0,0,0,0,33,Low,synthetic_simulation
+SYN-05544,Maddilapalem,medical,14,1,67,50,1,0,0,0,45,Medium,synthetic_simulation
+SYN-05561,Rushikonda,minor_injury,21,1,21,6,0,0,0,0,24,Low,synthetic_simulation
+SYN-05563,Maddilapalem,road_collision,45,5,65,30,0,0,0,0,79,High,synthetic_simulation
+SYN-05574,Gajuwaka,road_collision,31,4,35,11,0,0,0,0,38,Low,synthetic_simulation
+SYN-05591,RK Beach,medical,17,1,12,7,0,0,0,0,15,Low,synthetic_simulation
+SYN-05599,NAD Junction,public_safety,52,3,27,12,0,0,0,0,43,Medium,synthetic_simulation
+SYN-05600,Dwaraka Nagar,road_collision,40,1,31,19,0,0,0,0,37,Low,synthetic_simulation
+SYN-05617,Arilova,minor_injury,23,2,42,57,0,0,1,0,30,Low,synthetic_simulation
+SYN-05621,MVP Colony,minor_injury,6,1,32,54,0,0,1,0,31,Low,synthetic_simulation
+SYN-05623,Madhurawada,public_safety,40,2,7,48,0,0,0,0,44,Medium,synthetic_simulation
+SYN-05635,Gajuwaka,road_collision,45,2,30,21,0,0,0,0,52,Medium,synthetic_simulation
+SYN-05644,NAD Junction,road_collision,15,1,57,56,0,0,0,0,24,Low,synthetic_simulation
+SYN-05646,NAD Junction,road_collision,96,5,79,2,1,0,0,0,88,Critical,synthetic_simulation
+SYN-05654,NAD Junction,water_rescue,71,3,37,37,1,1,0,0,68,High,synthetic_simulation
+SYN-05680,Arilova,traffic_obstruction,8,1,58,23,0,0,0,0,17,Low,synthetic_simulation
+SYN-05681,NAD Junction,medical,47,1,49,60,0,0,0,0,54,Medium,synthetic_simulation
+SYN-05688,Madhurawada,building_fire,30,6,49,15,0,1,0,0,49,Medium,synthetic_simulation
+SYN-05690,Dwaraka Nagar,water_rescue,50,2,74,39,1,0,0,0,61,High,synthetic_simulation
+SYN-05701,Maddilapalem,road_collision,85,3,81,18,0,0,0,0,80,Critical,synthetic_simulation
+SYN-05707,Arilova,road_collision,60,3,30,37,1,0,0,0,66,High,synthetic_simulation
+SYN-05718,Maddilapalem,water_rescue,53,2,25,32,0,0,0,0,57,Medium,synthetic_simulation
+SYN-05736,Rushikonda,building_fire,50,4,32,16,1,1,0,0,65,High,synthetic_simulation
+SYN-05752,Rushikonda,road_collision,51,2,49,52,0,0,1,0,76,High,synthetic_simulation
+SYN-05753,Maddilapalem,medical,62,1,66,50,0,0,1,0,53,Medium,synthetic_simulation
+SYN-05757,Arilova,medical,36,1,36,6,0,1,0,0,54,Medium,synthetic_simulation
+SYN-05775,Dwaraka Nagar,building_fire,66,6,91,24,0,0,0,0,85,Critical,synthetic_simulation
+SYN-05778,Rushikonda,public_safety,40,2,59,10,0,0,0,0,37,Low,synthetic_simulation
+SYN-05799,Arilova,medical,0,1,30,30,0,0,0,0,17,Low,synthetic_simulation
+SYN-05803,Gajuwaka,minor_injury,32,1,51,1,0,0,0,0,15,Low,synthetic_simulation
+SYN-05805,MVP Colony,building_fire,13,3,13,57,0,0,0,0,16,Low,synthetic_simulation
+SYN-05823,Gajuwaka,medical,52,1,57,29,0,1,0,0,78,High,synthetic_simulation
+SYN-05827,Dwaraka Nagar,road_collision,100,4,98,55,0,1,0,0,90,Critical,synthetic_simulation
+SYN-05830,RK Beach,medical,6,1,31,14,0,0,0,0,33,Low,synthetic_simulation
+SYN-05833,Dwaraka Nagar,road_collision,60,3,54,42,0,1,0,0,86,Critical,synthetic_simulation
+SYN-05850,Dwaraka Nagar,building_fire,61,8,49,14,0,1,0,0,80,Critical,synthetic_simulation
+SYN-05880,Maddilapalem,road_collision,63,3,38,42,1,0,1,0,66,High,synthetic_simulation
+SYN-05892,Maddilapalem,medical,67,1,79,28,0,0,0,0,85,Critical,synthetic_simulation
+SYN-05912,Maddilapalem,road_collision,41,2,35,29,0,0,0,0,43,Medium,synthetic_simulation
+SYN-05926,Gajuwaka,building_fire,73,4,96,39,1,0,0,0,92,Critical,synthetic_simulation
+SYN-05934,MVP Colony,building_fire,64,6,28,29,0,0,0,0,65,High,synthetic_simulation
+SYN-05939,Dwaraka Nagar,medical,2,2,25,27,0,0,0,0,24,Low,synthetic_simulation
+SYN-05963,Arilova,building_fire,29,3,41,25,1,0,0,0,36,Low,synthetic_simulation
+SYN-05988,Madhurawada,medical,16,1,43,32,0,1,0,0,40,Medium,synthetic_simulation
+SYN-05992,Madhurawada,medical,56,2,17,42,0,1,0,0,51,Medium,synthetic_simulation
+SYN-05993,Dwaraka Nagar,building_fire,35,6,33,30,0,0,1,0,45,Medium,synthetic_simulation
+SYN-06002,RK Beach,public_safety,59,3,37,23,0,0,0,0,64,High,synthetic_simulation
+SYN-06017,Dwaraka Nagar,medical,22,1,27,11,0,0,0,0,16,Low,synthetic_simulation
+SYN-06018,Gajuwaka,traffic_obstruction,0,2,4,36,0,0,0,0,16,Low,synthetic_simulation
+SYN-06020,Rushikonda,medical,40,1,59,34,0,0,0,0,49,Medium,synthetic_simulation
+SYN-06021,Madhurawada,public_safety,55,2,60,20,0,0,0,0,72,High,synthetic_simulation
+SYN-06089,Gajuwaka,road_collision,66,2,28,44,0,0,0,0,48,Medium,synthetic_simulation
+SYN-06094,MVP Colony,minor_injury,37,1,51,0,0,1,0,0,31,Low,synthetic_simulation
+SYN-06106,NAD Junction,public_safety,5,4,29,16,0,0,0,0,27,Low,synthetic_simulation
+SYN-06119,Arilova,building_fire,93,13,28,28,1,0,0,0,100,Critical,synthetic_simulation
+SYN-06120,Rushikonda,building_fire,79,10,57,18,0,0,0,0,92,Critical,synthetic_simulation
+SYN-06143,Rushikonda,road_collision,44,2,50,38,0,0,0,0,65,High,synthetic_simulation
+SYN-06153,NAD Junction,road_collision,50,2,4,5,0,0,0,0,30,Low,synthetic_simulation
+SYN-06166,Gajuwaka,medical,18,1,19,56,0,0,0,0,13,Low,synthetic_simulation
+SYN-06176,RK Beach,water_rescue,57,1,28,15,0,0,0,0,52,Medium,synthetic_simulation
+SYN-06181,Arilova,road_collision,60,6,67,40,0,0,0,0,68,High,synthetic_simulation
+SYN-06185,RK Beach,traffic_obstruction,46,4,18,51,0,0,0,0,47,Medium,synthetic_simulation
+SYN-06222,Arilova,building_fire,10,3,13,37,0,0,0,0,26,Low,synthetic_simulation
+SYN-06224,Dwaraka Nagar,water_rescue,9,2,14,43,0,0,0,0,36,Low,synthetic_simulation
+SYN-06257,Madhurawada,road_collision,29,1,61,6,1,0,0,0,32,Low,synthetic_simulation
+SYN-06268,Rushikonda,road_collision,20,4,11,42,0,0,0,0,37,Low,synthetic_simulation
+SYN-06269,RK Beach,medical,12,1,27,43,0,0,0,0,23,Low,synthetic_simulation
+SYN-06270,Dwaraka Nagar,building_fire,65,8,77,53,0,1,0,0,86,Critical,synthetic_simulation
+SYN-06274,Gajuwaka,road_collision,86,4,91,31,0,0,1,0,81,Critical,synthetic_simulation
+SYN-06283,Arilova,building_fire,80,5,47,46,0,0,0,0,98,Critical,synthetic_simulation
+SYN-06287,Rushikonda,road_collision,57,4,87,2,0,0,0,0,80,Critical,synthetic_simulation
+SYN-06305,RK Beach,road_collision,39,6,36,34,0,0,0,0,73,High,synthetic_simulation
+SYN-06308,Madhurawada,road_collision,14,2,40,52,0,0,0,0,46,Medium,synthetic_simulation
+SYN-06312,RK Beach,road_collision,79,3,73,41,0,0,0,0,80,Critical,synthetic_simulation
+SYN-06315,Maddilapalem,medical,76,2,83,21,0,0,0,0,87,Critical,synthetic_simulation
+SYN-06317,Madhurawada,traffic_obstruction,36,2,36,51,0,0,0,0,53,Medium,synthetic_simulation
+SYN-06318,NAD Junction,medical,61,1,62,22,0,0,0,0,67,High,synthetic_simulation
+SYN-06323,Dwaraka Nagar,road_collision,54,2,72,26,0,0,0,0,62,High,synthetic_simulation
+SYN-06349,Gajuwaka,minor_injury,0,1,0,43,0,0,0,0,8,Low,synthetic_simulation
+SYN-06351,Madhurawada,medical,86,1,74,34,0,0,0,0,77,High,synthetic_simulation
+SYN-06362,Gajuwaka,traffic_obstruction,0,1,7,0,0,0,0,0,18,Low,synthetic_simulation
+SYN-06367,Rushikonda,medical,38,1,34,49,0,0,0,0,53,Medium,synthetic_simulation
+SYN-06370,Arilova,road_collision,29,1,31,38,0,0,1,0,42,Medium,synthetic_simulation
+SYN-06374,Gajuwaka,medical,73,1,62,39,0,0,0,0,63,High,synthetic_simulation
+SYN-06376,Dwaraka Nagar,traffic_obstruction,8,1,29,7,0,0,0,0,0,Low,synthetic_simulation
+SYN-06378,Maddilapalem,medical,48,1,16,16,0,0,0,0,33,Low,synthetic_simulation
+SYN-06419,Maddilapalem,minor_injury,60,1,29,53,0,0,0,0,44,Medium,synthetic_simulation
+SYN-06446,Maddilapalem,road_collision,86,3,100,34,0,0,0,0,87,Critical,synthetic_simulation
+SYN-06450,Maddilapalem,building_fire,42,6,55,50,0,1,0,0,72,High,synthetic_simulation
+SYN-06463,Madhurawada,road_collision,26,2,69,10,0,0,0,0,43,Medium,synthetic_simulation
+SYN-06468,Dwaraka Nagar,building_fire,19,4,55,43,0,1,0,0,46,Medium,synthetic_simulation
+SYN-06480,Maddilapalem,road_collision,15,1,3,4,0,0,0,0,6,Low,synthetic_simulation
+SYN-06491,MVP Colony,minor_injury,54,1,50,16,0,0,1,0,45,Medium,synthetic_simulation
+SYN-06499,Rushikonda,road_collision,37,2,29,9,0,0,1,0,37,Low,synthetic_simulation
+SYN-06532,Madhurawada,medical,100,1,100,58,0,0,1,1,100,Critical,synthetic_simulation
+SYN-06548,RK Beach,public_safety,8,2,24,57,0,0,0,0,15,Low,synthetic_simulation
+SYN-06550,RK Beach,building_fire,35,3,44,20,1,0,0,0,59,Medium,synthetic_simulation
+SYN-06581,Madhurawada,minor_injury,38,1,37,12,0,0,0,0,31,Low,synthetic_simulation
+SYN-06596,Rushikonda,medical,46,1,56,16,0,0,0,0,24,Low,synthetic_simulation
+SYN-06617,Arilova,minor_injury,10,1,23,12,0,0,0,0,21,Low,synthetic_simulation
+SYN-06642,Arilova,medical,19,1,23,56,0,0,0,0,33,Low,synthetic_simulation
+SYN-06651,Gajuwaka,minor_injury,44,1,66,51,0,0,0,0,54,Medium,synthetic_simulation
+SYN-06665,Arilova,road_collision,26,2,16,14,0,0,0,0,29,Low,synthetic_simulation
+SYN-06679,Rushikonda,minor_injury,25,1,26,58,0,0,0,0,21,Low,synthetic_simulation
+SYN-06680,Dwaraka Nagar,public_safety,0,3,36,60,0,0,0,0,21,Low,synthetic_simulation
+SYN-06689,Arilova,road_collision,52,4,53,46,1,0,0,0,74,High,synthetic_simulation
+SYN-06707,Maddilapalem,minor_injury,0,1,11,4,0,0,0,0,29,Low,synthetic_simulation
+SYN-06715,Gajuwaka,building_fire,20,2,50,31,0,0,0,0,53,Medium,synthetic_simulation
+SYN-06720,Madhurawada,building_fire,78,3,67,58,1,1,0,1,98,Critical,synthetic_simulation
+SYN-06730,MVP Colony,road_collision,97,3,90,18,0,0,0,0,98,Critical,synthetic_simulation
+SYN-06734,Dwaraka Nagar,building_fire,63,8,37,59,0,0,1,0,78,High,synthetic_simulation
+SYN-06737,Dwaraka Nagar,minor_injury,0,1,17,31,0,0,0,0,18,Low,synthetic_simulation
+SYN-06762,MVP Colony,medical,5,2,23,56,0,0,1,0,19,Low,synthetic_simulation
+SYN-06779,Maddilapalem,medical,59,2,52,17,0,1,0,0,65,High,synthetic_simulation
+SYN-06784,Madhurawada,medical,58,2,54,44,0,0,0,0,38,Low,synthetic_simulation
+SYN-06789,Madhurawada,road_collision,46,5,32,54,0,0,0,0,45,Medium,synthetic_simulation
+SYN-06796,Maddilapalem,minor_injury,18,1,40,49,0,0,0,0,39,Low,synthetic_simulation
+SYN-06798,Madhurawada,medical,54,1,73,13,0,0,0,0,58,Medium,synthetic_simulation
+SYN-06808,MVP Colony,building_fire,67,5,50,4,0,0,0,0,60,High,synthetic_simulation
+SYN-06811,MVP Colony,medical,33,1,15,1,0,0,0,0,36,Low,synthetic_simulation
+SYN-06816,Gajuwaka,medical,91,1,96,28,0,0,1,0,85,Critical,synthetic_simulation
+SYN-06838,NAD Junction,medical,26,1,46,7,0,0,1,0,39,Low,synthetic_simulation
+SYN-06846,Rushikonda,minor_injury,15,1,0,56,1,0,0,0,19,Low,synthetic_simulation
+SYN-06863,Dwaraka Nagar,road_collision,0,2,5,56,1,0,0,0,30,Low,synthetic_simulation
+SYN-06877,Arilova,public_safety,34,5,19,1,0,0,1,0,40,Medium,synthetic_simulation
+SYN-06883,Maddilapalem,medical,94,1,52,16,0,0,0,0,54,Medium,synthetic_simulation
+SYN-06886,MVP Colony,road_collision,61,5,33,52,0,0,1,0,68,High,synthetic_simulation
+SYN-06904,Maddilapalem,public_safety,50,4,58,51,0,0,0,0,65,High,synthetic_simulation
+SYN-06908,Madhurawada,water_rescue,50,2,41,22,0,1,0,0,49,Medium,synthetic_simulation
+SYN-06910,RK Beach,medical,49,2,81,25,0,0,0,0,56,Medium,synthetic_simulation
+SYN-06924,Dwaraka Nagar,road_collision,75,2,32,7,0,0,0,0,77,High,synthetic_simulation
+SYN-06925,MVP Colony,road_collision,17,2,54,25,0,0,0,0,44,Medium,synthetic_simulation
+SYN-06926,RK Beach,medical,41,1,60,2,0,0,0,0,51,Medium,synthetic_simulation
+SYN-06944,Rushikonda,road_collision,87,6,89,9,0,0,0,0,100,Critical,synthetic_simulation
+SYN-06952,Arilova,traffic_obstruction,13,1,0,53,0,0,0,0,22,Low,synthetic_simulation
+SYN-06969,RK Beach,minor_injury,72,2,81,44,0,0,0,0,75,High,synthetic_simulation
+SYN-06977,Rushikonda,medical,53,1,54,9,0,0,0,0,63,High,synthetic_simulation
+SYN-06978,Madhurawada,medical,69,1,80,8,0,0,1,0,70,High,synthetic_simulation
+SYN-06990,RK Beach,traffic_obstruction,54,2,19,49,0,0,0,0,51,Medium,synthetic_simulation
+SYN-06991,Rushikonda,building_fire,35,5,63,55,0,0,0,0,53,Medium,synthetic_simulation
+SYN-06997,RK Beach,minor_injury,16,1,40,39,0,0,0,0,43,Medium,synthetic_simulation
+SYN-07001,MVP Colony,public_safety,20,1,0,39,0,0,1,0,17,Low,synthetic_simulation
+SYN-07008,NAD Junction,medical,27,2,58,56,0,0,1,0,29,Low,synthetic_simulation
+SYN-07010,Madhurawada,traffic_obstruction,8,1,0,58,0,0,1,0,17,Low,synthetic_simulation
+SYN-07023,Gajuwaka,public_safety,0,1,15,41,0,0,0,0,8,Low,synthetic_simulation
+SYN-07030,Dwaraka Nagar,building_fire,83,5,59,16,1,0,1,0,93,Critical,synthetic_simulation
+SYN-07043,Dwaraka Nagar,minor_injury,0,1,5,25,0,0,0,0,14,Low,synthetic_simulation
+SYN-07053,Rushikonda,minor_injury,48,1,78,0,0,0,0,0,38,Low,synthetic_simulation
+SYN-07058,Dwaraka Nagar,road_collision,34,2,17,53,0,0,1,0,40,Medium,synthetic_simulation
+SYN-07064,Arilova,road_collision,99,6,100,60,0,0,1,1,100,Critical,synthetic_simulation
+SYN-07068,Dwaraka Nagar,road_collision,42,4,60,59,0,0,0,0,53,Medium,synthetic_simulation
+SYN-07083,Madhurawada,medical,77,1,66,47,0,0,0,0,63,High,synthetic_simulation
+SYN-07087,Madhurawada,building_fire,36,2,26,27,0,0,0,0,56,Medium,synthetic_simulation
+SYN-07091,RK Beach,public_safety,29,4,45,8,0,0,0,0,47,Medium,synthetic_simulation
+SYN-07106,Dwaraka Nagar,medical,41,1,13,1,0,0,0,0,33,Low,synthetic_simulation
+SYN-07113,Rushikonda,road_collision,49,1,33,15,1,0,1,0,49,Medium,synthetic_simulation
+SYN-07114,Rushikonda,building_fire,93,7,82,27,0,1,1,0,100,Critical,synthetic_simulation
+SYN-07125,Arilova,traffic_obstruction,37,1,23,56,0,0,0,0,54,Medium,synthetic_simulation
+SYN-07139,Rushikonda,medical,34,1,19,8,0,0,0,0,35,Low,synthetic_simulation
+SYN-07144,Rushikonda,water_rescue,30,2,45,54,0,0,0,0,38,Low,synthetic_simulation
+SYN-07164,Dwaraka Nagar,water_rescue,68,2,68,27,1,0,0,0,62,High,synthetic_simulation
+SYN-07173,RK Beach,road_collision,93,5,72,6,0,0,0,0,76,High,synthetic_simulation
+SYN-07186,Gajuwaka,building_fire,25,6,37,48,1,0,0,0,54,Medium,synthetic_simulation
+SYN-07187,Dwaraka Nagar,medical,49,1,20,22,0,0,0,0,33,Low,synthetic_simulation
+SYN-07195,Maddilapalem,road_collision,58,2,23,23,0,0,0,0,50,Medium,synthetic_simulation
+SYN-07204,RK Beach,traffic_obstruction,65,2,64,22,0,0,0,0,67,High,synthetic_simulation
+SYN-07221,Arilova,medical,49,1,70,52,0,0,0,0,55,Medium,synthetic_simulation
+SYN-07225,Arilova,medical,26,1,26,19,0,0,0,0,36,Low,synthetic_simulation
+SYN-07245,Gajuwaka,road_collision,32,2,33,53,0,0,0,0,40,Medium,synthetic_simulation
+SYN-07248,Gajuwaka,water_rescue,45,3,68,44,0,1,0,0,78,High,synthetic_simulation
+SYN-07255,Dwaraka Nagar,building_fire,50,4,41,1,0,1,0,0,59,Medium,synthetic_simulation
+SYN-07262,Arilova,building_fire,73,8,84,6,0,1,0,0,93,Critical,synthetic_simulation
+SYN-07265,Rushikonda,public_safety,46,3,43,59,0,0,0,0,45,Medium,synthetic_simulation
+SYN-07281,Dwaraka Nagar,building_fire,60,7,55,48,0,0,0,0,67,High,synthetic_simulation
+SYN-07282,Maddilapalem,building_fire,57,5,77,17,0,0,0,0,63,High,synthetic_simulation
+SYN-07285,Madhurawada,road_collision,2,2,9,30,0,0,0,0,21,Low,synthetic_simulation
+SYN-07286,Rushikonda,building_fire,84,2,80,8,1,0,1,0,84,Critical,synthetic_simulation
+SYN-07302,Gajuwaka,traffic_obstruction,49,2,49,42,0,0,0,0,39,Low,synthetic_simulation
+SYN-07319,RK Beach,medical,42,1,58,31,0,0,0,0,37,Low,synthetic_simulation
+SYN-07336,RK Beach,medical,40,1,11,40,0,0,0,0,42,Medium,synthetic_simulation
+SYN-07373,NAD Junction,minor_injury,45,1,35,52,0,0,0,0,43,Medium,synthetic_simulation
+SYN-07378,Gajuwaka,medical,68,1,66,35,0,0,0,0,58,Medium,synthetic_simulation
+SYN-07384,Madhurawada,medical,37,1,35,30,0,0,0,0,38,Low,synthetic_simulation
+SYN-07392,Rushikonda,road_collision,61,3,80,11,1,0,0,0,74,High,synthetic_simulation
+SYN-07419,Rushikonda,building_fire,100,6,76,57,0,0,0,0,100,Critical,synthetic_simulation
+SYN-07429,Rushikonda,building_fire,98,10,100,38,0,1,0,0,100,Critical,synthetic_simulation
+SYN-07449,Maddilapalem,medical,51,1,40,33,0,0,0,0,36,Low,synthetic_simulation
+SYN-07455,Gajuwaka,building_fire,79,6,96,55,0,1,0,0,81,Critical,synthetic_simulation
+SYN-07457,Madhurawada,water_rescue,39,3,56,33,0,0,0,0,40,Medium,synthetic_simulation
+SYN-07470,MVP Colony,minor_injury,86,1,85,50,0,0,1,0,85,Critical,synthetic_simulation
+SYN-07474,Maddilapalem,road_collision,63,3,56,30,0,0,1,0,54,Medium,synthetic_simulation
+SYN-07475,RK Beach,medical,66,2,89,54,0,0,1,0,68,High,synthetic_simulation
+SYN-07490,Gajuwaka,road_collision,39,2,59,29,0,0,0,0,61,High,synthetic_simulation
+SYN-07502,NAD Junction,minor_injury,46,2,66,38,0,1,1,0,61,High,synthetic_simulation
+SYN-07504,Rushikonda,medical,41,2,51,57,0,0,0,0,72,High,synthetic_simulation
+SYN-07512,Dwaraka Nagar,road_collision,43,1,39,27,0,0,0,0,27,Low,synthetic_simulation
+SYN-07514,MVP Colony,road_collision,28,4,47,39,0,0,0,0,58,Medium,synthetic_simulation
+SYN-07525,RK Beach,road_collision,80,5,92,14,0,0,0,0,71,High,synthetic_simulation
+SYN-07530,Maddilapalem,medical,49,1,48,14,0,0,0,0,39,Low,synthetic_simulation
+SYN-07533,Rushikonda,road_collision,99,7,56,39,0,0,0,1,100,Critical,synthetic_simulation
+SYN-07534,MVP Colony,water_rescue,73,3,58,36,0,1,0,0,67,High,synthetic_simulation
+SYN-07537,Maddilapalem,minor_injury,0,1,0,56,0,0,1,0,9,Low,synthetic_simulation
+SYN-07539,MVP Colony,building_fire,24,5,20,58,0,1,0,0,51,Medium,synthetic_simulation
+SYN-07540,RK Beach,water_rescue,76,3,64,33,1,1,1,0,74,High,synthetic_simulation
+SYN-07550,Maddilapalem,road_collision,40,4,34,42,0,0,0,0,57,Medium,synthetic_simulation
+SYN-07558,Dwaraka Nagar,road_collision,82,3,87,21,0,0,0,0,97,Critical,synthetic_simulation
+SYN-07559,NAD Junction,road_collision,45,2,56,45,0,0,0,0,50,Medium,synthetic_simulation
+SYN-07564,Maddilapalem,road_collision,60,3,64,35,0,0,0,0,66,High,synthetic_simulation
+SYN-07568,Rushikonda,minor_injury,33,1,0,7,0,0,1,0,8,Low,synthetic_simulation
+SYN-07582,Maddilapalem,public_safety,100,5,100,18,0,0,0,0,97,Critical,synthetic_simulation
+SYN-07588,Arilova,public_safety,0,1,32,8,0,0,0,0,14,Low,synthetic_simulation
+SYN-07596,Rushikonda,minor_injury,51,2,50,14,1,0,1,0,60,High,synthetic_simulation
+SYN-07605,Maddilapalem,medical,90,1,100,46,0,0,0,1,82,Critical,synthetic_simulation
+SYN-07606,RK Beach,minor_injury,0,1,35,17,0,0,0,0,6,Low,synthetic_simulation
+SYN-07643,Dwaraka Nagar,public_safety,30,6,39,36,0,0,1,0,41,Medium,synthetic_simulation
+SYN-07646,Madhurawada,medical,21,2,24,15,0,0,0,0,41,Medium,synthetic_simulation
+SYN-07652,Rushikonda,road_collision,28,2,48,14,0,0,0,0,34,Low,synthetic_simulation
+SYN-07653,RK Beach,building_fire,86,8,89,7,1,1,1,0,100,Critical,synthetic_simulation
+SYN-07655,Dwaraka Nagar,minor_injury,5,1,28,18,0,0,0,0,16,Low,synthetic_simulation
+SYN-07662,Rushikonda,public_safety,64,5,68,43,0,0,0,0,71,High,synthetic_simulation
+SYN-07675,Madhurawada,building_fire,68,7,46,37,1,0,0,0,67,High,synthetic_simulation
+SYN-07680,RK Beach,water_rescue,90,3,55,44,0,1,0,0,95,Critical,synthetic_simulation
+SYN-07685,Madhurawada,medical,47,1,51,57,0,0,0,0,44,Medium,synthetic_simulation
+SYN-07687,Madhurawada,minor_injury,61,2,56,0,0,0,0,0,44,Medium,synthetic_simulation
+SYN-07689,NAD Junction,medical,29,1,56,9,0,0,0,0,38,Low,synthetic_simulation
+SYN-07695,Rushikonda,road_collision,32,5,8,2,0,0,0,0,51,Medium,synthetic_simulation
+SYN-07716,NAD Junction,water_rescue,37,4,58,45,0,0,0,0,48,Medium,synthetic_simulation
+SYN-07743,Gajuwaka,minor_injury,7,1,12,8,0,0,0,0,7,Low,synthetic_simulation
+SYN-07746,Gajuwaka,traffic_obstruction,15,1,31,5,0,0,1,0,35,Low,synthetic_simulation
+SYN-07751,Gajuwaka,minor_injury,54,1,11,6,0,0,0,0,36,Low,synthetic_simulation
+SYN-07758,Gajuwaka,public_safety,26,1,25,29,0,0,0,0,35,Low,synthetic_simulation
+SYN-07762,Gajuwaka,building_fire,65,10,85,23,1,1,0,1,100,Critical,synthetic_simulation
+SYN-07773,Maddilapalem,minor_injury,45,1,20,27,0,0,0,0,42,Medium,synthetic_simulation
+SYN-07774,Maddilapalem,medical,76,2,13,31,0,0,0,0,68,High,synthetic_simulation
+SYN-07784,RK Beach,road_collision,73,1,68,23,1,0,1,0,93,Critical,synthetic_simulation
+SYN-07788,Dwaraka Nagar,building_fire,40,6,13,16,0,0,0,0,41,Medium,synthetic_simulation
+SYN-07790,Dwaraka Nagar,public_safety,20,1,9,8,0,0,0,0,24,Low,synthetic_simulation
+SYN-07801,Gajuwaka,building_fire,92,5,48,58,1,1,0,0,100,Critical,synthetic_simulation
+SYN-07808,Gajuwaka,medical,67,1,85,3,0,0,0,0,70,High,synthetic_simulation
+SYN-07811,RK Beach,road_collision,75,3,75,15,1,0,0,0,89,Critical,synthetic_simulation
+SYN-07826,NAD Junction,medical,73,1,38,6,0,0,0,0,56,Medium,synthetic_simulation
+SYN-07828,Rushikonda,medical,71,1,45,4,0,0,0,0,51,Medium,synthetic_simulation
+SYN-07832,Rushikonda,building_fire,53,5,72,10,0,1,0,0,73,High,synthetic_simulation
+SYN-07856,Dwaraka Nagar,minor_injury,0,1,0,14,0,0,0,0,15,Low,synthetic_simulation
+SYN-07865,Gajuwaka,minor_injury,26,1,38,33,0,0,0,0,30,Low,synthetic_simulation
+SYN-07873,RK Beach,building_fire,27,1,10,54,0,1,1,0,39,Low,synthetic_simulation
+SYN-07876,NAD Junction,public_safety,4,1,0,12,0,0,0,0,6,Low,synthetic_simulation
+SYN-07881,Gajuwaka,road_collision,85,2,64,5,1,0,0,1,86,Critical,synthetic_simulation
+SYN-07887,Gajuwaka,medical,15,1,0,0,0,0,0,0,15,Low,synthetic_simulation
+SYN-07894,Arilova,road_collision,63,5,55,47,1,0,0,0,58,Medium,synthetic_simulation
+SYN-07898,Madhurawada,road_collision,39,3,36,19,0,0,0,0,48,Medium,synthetic_simulation
+SYN-07909,Rushikonda,minor_injury,52,1,16,12,0,0,0,0,44,Medium,synthetic_simulation
+SYN-07919,Maddilapalem,road_collision,74,1,96,46,0,0,0,0,62,High,synthetic_simulation
+SYN-07938,Rushikonda,road_collision,83,3,89,11,1,1,1,1,100,Critical,synthetic_simulation
+SYN-07955,Rushikonda,road_collision,44,1,41,8,0,0,0,0,31,Low,synthetic_simulation
+SYN-07958,Dwaraka Nagar,public_safety,14,5,7,31,0,0,0,0,32,Low,synthetic_simulation
+SYN-07972,NAD Junction,traffic_obstruction,19,2,48,54,0,0,0,0,27,Low,synthetic_simulation
+SYN-07997,MVP Colony,medical,85,1,87,30,0,0,0,0,71,High,synthetic_simulation
+SYN-08004,Maddilapalem,minor_injury,25,2,55,14,0,0,0,0,42,Medium,synthetic_simulation
+SYN-08019,Maddilapalem,minor_injury,0,1,0,6,0,0,0,0,7,Low,synthetic_simulation
+SYN-08033,RK Beach,public_safety,0,2,26,3,0,0,0,0,11,Low,synthetic_simulation
+SYN-08037,NAD Junction,building_fire,45,5,62,46,1,1,0,0,75,High,synthetic_simulation
+SYN-08052,Maddilapalem,medical,17,1,17,41,0,0,1,0,27,Low,synthetic_simulation
+SYN-08075,Madhurawada,road_collision,0,2,27,31,0,0,0,0,15,Low,synthetic_simulation
+SYN-08077,Maddilapalem,road_collision,56,1,67,6,1,0,0,0,61,High,synthetic_simulation
+SYN-08084,Dwaraka Nagar,medical,13,1,33,9,0,0,0,0,35,Low,synthetic_simulation
+SYN-08109,NAD Junction,minor_injury,32,1,33,54,0,0,1,0,36,Low,synthetic_simulation
+SYN-08129,Rushikonda,medical,100,2,48,23,0,0,1,1,100,Critical,synthetic_simulation
+SYN-08146,Gajuwaka,minor_injury,34,1,42,25,0,0,1,0,43,Medium,synthetic_simulation
+SYN-08153,Dwaraka Nagar,road_collision,33,3,33,53,1,0,0,0,53,Medium,synthetic_simulation
+SYN-08154,Gajuwaka,road_collision,79,3,94,40,0,0,0,1,100,Critical,synthetic_simulation
+SYN-08164,MVP Colony,water_rescue,46,1,10,17,0,1,0,0,47,Medium,synthetic_simulation
+SYN-08193,Dwaraka Nagar,minor_injury,7,1,20,1,0,0,0,0,8,Low,synthetic_simulation
+SYN-08196,MVP Colony,road_collision,75,4,65,47,0,0,0,0,71,High,synthetic_simulation
+SYN-08206,RK Beach,medical,45,2,54,30,0,0,0,0,77,High,synthetic_simulation
+SYN-08234,Maddilapalem,water_rescue,100,3,100,56,1,1,0,1,100,Critical,synthetic_simulation
+SYN-08235,RK Beach,road_collision,52,5,46,18,1,0,0,0,69,High,synthetic_simulation
+SYN-08252,Madhurawada,building_fire,86,6,75,20,0,0,1,0,94,Critical,synthetic_simulation
+SYN-08255,Rushikonda,road_collision,68,1,58,19,0,0,0,0,50,Medium,synthetic_simulation
+SYN-08257,Arilova,water_rescue,23,2,0,12,0,0,0,0,25,Low,synthetic_simulation
+SYN-08264,Gajuwaka,water_rescue,58,4,81,4,0,1,0,0,81,Critical,synthetic_simulation
+SYN-08267,Dwaraka Nagar,road_collision,0,1,10,39,0,0,0,0,8,Low,synthetic_simulation
+SYN-08268,Madhurawada,building_fire,64,5,64,29,0,1,0,0,73,High,synthetic_simulation
+SYN-08322,NAD Junction,road_collision,49,1,37,30,0,0,0,0,51,Medium,synthetic_simulation
+SYN-08323,Madhurawada,road_collision,82,5,58,12,1,0,0,0,97,Critical,synthetic_simulation
+SYN-08328,Rushikonda,building_fire,72,5,72,11,0,1,0,0,83,Critical,synthetic_simulation
+SYN-08334,RK Beach,medical,73,1,61,2,0,0,0,0,56,Medium,synthetic_simulation
+SYN-08341,Maddilapalem,road_collision,22,2,47,5,0,0,0,0,40,Medium,synthetic_simulation
+SYN-08345,Gajuwaka,medical,44,1,66,32,0,0,0,0,55,Medium,synthetic_simulation
+SYN-08372,NAD Junction,traffic_obstruction,17,1,40,13,0,0,0,0,26,Low,synthetic_simulation
+SYN-08388,Gajuwaka,building_fire,29,6,28,6,0,0,0,0,52,Medium,synthetic_simulation
+SYN-08392,Madhurawada,medical,59,1,80,35,0,0,0,0,58,Medium,synthetic_simulation
+SYN-08393,Rushikonda,road_collision,68,1,81,44,0,0,0,0,64,High,synthetic_simulation
+SYN-08399,Rushikonda,medical,56,2,50,25,0,0,0,0,59,Medium,synthetic_simulation
+SYN-08400,Madhurawada,public_safety,15,1,5,22,0,0,0,0,12,Low,synthetic_simulation
+SYN-08405,MVP Colony,medical,100,2,91,47,0,0,1,1,100,Critical,synthetic_simulation
+SYN-08406,Arilova,medical,24,1,28,59,0,0,0,0,51,Medium,synthetic_simulation
+SYN-08408,Maddilapalem,medical,75,1,69,0,0,0,1,0,77,High,synthetic_simulation
+SYN-08418,Madhurawada,road_collision,38,1,77,21,1,0,1,0,52,Medium,synthetic_simulation
+SYN-08428,RK Beach,road_collision,7,3,34,34,0,0,0,0,29,Low,synthetic_simulation
+SYN-08447,Dwaraka Nagar,building_fire,99,7,95,52,0,1,1,1,100,Critical,synthetic_simulation
+SYN-08462,Maddilapalem,medical,87,1,68,31,0,0,0,0,72,High,synthetic_simulation
+SYN-08471,Rushikonda,medical,37,2,29,26,0,0,0,0,36,Low,synthetic_simulation
+SYN-08476,NAD Junction,minor_injury,35,1,12,24,0,0,0,0,28,Low,synthetic_simulation
+SYN-08506,Gajuwaka,medical,94,1,96,8,0,0,1,1,99,Critical,synthetic_simulation
+SYN-08522,RK Beach,traffic_obstruction,49,3,72,38,0,0,0,0,54,Medium,synthetic_simulation
+SYN-08525,Rushikonda,road_collision,50,1,77,47,1,0,0,0,69,High,synthetic_simulation
+SYN-08541,Gajuwaka,public_safety,0,3,4,58,0,0,0,0,14,Low,synthetic_simulation
+SYN-08544,Maddilapalem,road_collision,36,2,46,21,0,0,0,0,38,Low,synthetic_simulation
+SYN-08550,Dwaraka Nagar,public_safety,47,2,76,23,0,0,0,0,61,High,synthetic_simulation
+SYN-08552,Maddilapalem,minor_injury,5,2,4,15,0,0,0,0,12,Low,synthetic_simulation
+SYN-08555,Arilova,road_collision,57,4,63,0,0,0,0,0,61,High,synthetic_simulation
+SYN-08567,Arilova,medical,68,1,25,59,0,0,0,0,55,Medium,synthetic_simulation
+SYN-08592,Madhurawada,road_collision,66,4,56,46,0,0,0,0,74,High,synthetic_simulation
+SYN-08606,Madhurawada,water_rescue,76,2,90,46,0,1,1,0,96,Critical,synthetic_simulation
+SYN-08610,Dwaraka Nagar,building_fire,65,4,53,45,0,0,0,0,77,High,synthetic_simulation
+SYN-08618,Arilova,medical,78,2,70,9,0,0,0,0,75,High,synthetic_simulation
+SYN-08623,Rushikonda,road_collision,15,3,5,57,1,0,1,0,45,Medium,synthetic_simulation
+SYN-08626,NAD Junction,medical,56,2,33,59,0,0,0,0,62,High,synthetic_simulation
+SYN-08628,NAD Junction,medical,32,2,29,45,0,0,0,0,35,Low,synthetic_simulation
+SYN-08654,Arilova,building_fire,69,6,49,45,0,0,0,0,76,High,synthetic_simulation
+SYN-08663,Arilova,road_collision,88,6,69,19,0,0,0,0,70,High,synthetic_simulation
+SYN-08667,MVP Colony,medical,40,1,52,34,0,0,0,0,38,Low,synthetic_simulation
+SYN-08697,Dwaraka Nagar,minor_injury,77,1,94,1,0,1,0,0,61,High,synthetic_simulation
+SYN-08708,Arilova,building_fire,46,7,54,15,1,0,0,0,63,High,synthetic_simulation
+SYN-08709,Madhurawada,medical,69,3,69,59,0,0,0,0,75,High,synthetic_simulation
+SYN-08710,Dwaraka Nagar,public_safety,39,1,33,58,0,0,1,0,42,Medium,synthetic_simulation
+SYN-08736,Maddilapalem,medical,60,2,33,31,0,0,0,0,48,Medium,synthetic_simulation
+SYN-08757,Gajuwaka,traffic_obstruction,28,1,48,28,0,0,1,0,41,Medium,synthetic_simulation
+SYN-08764,RK Beach,building_fire,64,6,61,13,0,1,0,0,83,Critical,synthetic_simulation
+SYN-08780,Maddilapalem,minor_injury,28,1,37,30,0,0,1,0,26,Low,synthetic_simulation
+SYN-08781,Gajuwaka,road_collision,96,2,88,59,1,0,0,0,89,Critical,synthetic_simulation
+SYN-08783,RK Beach,traffic_obstruction,29,3,67,15,0,0,0,0,45,Medium,synthetic_simulation
+SYN-08792,NAD Junction,road_collision,34,3,52,35,0,0,0,0,57,Medium,synthetic_simulation
+SYN-08795,Maddilapalem,minor_injury,61,1,84,17,0,0,1,0,37,Low,synthetic_simulation
+SYN-08810,Arilova,medical,79,1,44,0,0,0,0,0,45,Medium,synthetic_simulation
+SYN-08818,Madhurawada,road_collision,68,2,65,30,0,0,0,0,62,High,synthetic_simulation
+SYN-08826,RK Beach,medical,26,3,14,44,0,0,0,0,33,Low,synthetic_simulation
+SYN-08830,RK Beach,water_rescue,97,2,93,24,0,1,0,0,76,High,synthetic_simulation
+SYN-08832,Rushikonda,medical,73,1,46,56,0,0,0,0,56,Medium,synthetic_simulation
+SYN-08850,RK Beach,public_safety,23,1,5,25,0,0,0,0,16,Low,synthetic_simulation
+SYN-08853,Gajuwaka,building_fire,37,5,44,46,0,0,0,0,61,High,synthetic_simulation
+SYN-08879,Madhurawada,medical,54,1,25,33,0,0,1,0,55,Medium,synthetic_simulation
+SYN-08882,Arilova,minor_injury,15,1,14,38,0,0,0,0,17,Low,synthetic_simulation
+SYN-08886,Gajuwaka,water_rescue,94,2,100,5,0,1,0,0,79,High,synthetic_simulation
+SYN-08904,NAD Junction,public_safety,36,2,44,10,0,0,1,0,43,Medium,synthetic_simulation
+SYN-08906,Rushikonda,minor_injury,3,1,15,17,0,0,0,0,25,Low,synthetic_simulation
+SYN-08912,Madhurawada,medical,49,1,53,34,0,0,0,0,63,High,synthetic_simulation
+SYN-08916,Arilova,minor_injury,35,2,54,12,0,0,1,0,50,Medium,synthetic_simulation
+SYN-08921,Rushikonda,water_rescue,67,1,88,4,0,0,1,0,72,High,synthetic_simulation
+SYN-08922,NAD Junction,traffic_obstruction,66,1,53,22,0,0,0,0,48,Medium,synthetic_simulation
+SYN-08935,Rushikonda,road_collision,34,3,9,3,1,0,0,0,34,Low,synthetic_simulation
+SYN-08939,RK Beach,medical,2,1,15,30,0,0,0,0,37,Low,synthetic_simulation
+SYN-08949,Rushikonda,building_fire,54,6,87,59,0,1,0,0,75,High,synthetic_simulation
+SYN-08969,Dwaraka Nagar,road_collision,74,1,93,43,1,0,1,0,77,High,synthetic_simulation
+SYN-08971,Maddilapalem,medical,45,4,54,26,0,0,0,0,53,Medium,synthetic_simulation
+SYN-08990,Maddilapalem,road_collision,82,4,77,50,1,0,0,0,85,Critical,synthetic_simulation
+SYN-08991,RK Beach,minor_injury,0,1,5,38,0,0,0,0,10,Low,synthetic_simulation
+SYN-09000,MVP Colony,water_rescue,91,5,85,15,0,0,0,0,100,Critical,synthetic_simulation
+SYN-09007,NAD Junction,building_fire,73,6,75,17,1,1,0,0,87,Critical,synthetic_simulation
+SYN-09009,Dwaraka Nagar,medical,52,2,43,16,0,1,0,0,57,Medium,synthetic_simulation
+SYN-09010,NAD Junction,road_collision,32,3,16,50,0,0,1,0,40,Medium,synthetic_simulation
+SYN-09047,Rushikonda,public_safety,62,2,55,8,0,0,0,0,53,Medium,synthetic_simulation
+SYN-09064,MVP Colony,traffic_obstruction,11,1,0,39,1,0,0,0,15,Low,synthetic_simulation
+SYN-09077,Arilova,traffic_obstruction,38,1,28,4,0,0,1,0,26,Low,synthetic_simulation
+SYN-09087,RK Beach,medical,96,1,100,7,0,0,0,1,88,Critical,synthetic_simulation
+SYN-09092,NAD Junction,building_fire,69,6,61,21,0,1,1,0,88,Critical,synthetic_simulation
+SYN-09103,Madhurawada,road_collision,61,1,42,38,0,0,1,0,53,Medium,synthetic_simulation
+SYN-09116,Gajuwaka,water_rescue,47,2,76,58,1,0,1,0,62,High,synthetic_simulation
+SYN-09137,MVP Colony,medical,70,1,49,5,0,0,1,0,60,High,synthetic_simulation
+SYN-09140,Maddilapalem,public_safety,27,3,34,44,0,0,0,0,43,Medium,synthetic_simulation
+SYN-09141,NAD Junction,building_fire,63,12,58,49,0,1,0,0,100,Critical,synthetic_simulation
+SYN-09147,Madhurawada,minor_injury,51,1,45,50,0,0,0,0,34,Low,synthetic_simulation
+SYN-09148,Maddilapalem,medical,70,1,100,42,0,0,0,0,80,Critical,synthetic_simulation
+SYN-09149,MVP Colony,building_fire,51,3,48,25,1,0,1,0,77,High,synthetic_simulation
+SYN-09153,NAD Junction,road_collision,27,3,47,34,0,0,0,0,51,Medium,synthetic_simulation
+SYN-09156,Rushikonda,building_fire,30,9,85,59,0,0,0,0,86,Critical,synthetic_simulation
+SYN-09167,Dwaraka Nagar,medical,53,1,30,34,0,0,0,0,46,Medium,synthetic_simulation
+SYN-09169,Arilova,medical,58,2,55,8,0,0,0,0,81,Critical,synthetic_simulation
+SYN-09183,MVP Colony,medical,87,1,83,48,0,0,1,1,99,Critical,synthetic_simulation
+SYN-09190,MVP Colony,water_rescue,100,2,88,23,1,1,0,0,100,Critical,synthetic_simulation
+SYN-09216,Madhurawada,road_collision,56,2,66,57,1,0,1,0,86,Critical,synthetic_simulation
+SYN-09218,Gajuwaka,road_collision,91,3,45,55,1,0,0,0,83,Critical,synthetic_simulation
+SYN-09235,Dwaraka Nagar,traffic_obstruction,20,2,19,34,0,0,0,0,32,Low,synthetic_simulation
+SYN-09236,NAD Junction,road_collision,46,3,44,34,0,0,1,0,53,Medium,synthetic_simulation
+SYN-09238,Rushikonda,medical,69,1,83,11,0,0,0,0,61,High,synthetic_simulation
+SYN-09244,RK Beach,road_collision,19,6,19,40,1,0,0,0,50,Medium,synthetic_simulation
+SYN-09255,Gajuwaka,road_collision,66,5,70,13,0,0,0,0,78,High,synthetic_simulation
+SYN-09261,MVP Colony,road_collision,37,3,35,11,0,0,0,0,40,Medium,synthetic_simulation
+SYN-09264,Maddilapalem,medical,11,1,28,39,0,0,0,0,28,Low,synthetic_simulation
+SYN-09270,Maddilapalem,building_fire,46,6,67,9,1,1,0,0,69,High,synthetic_simulation
+SYN-09322,Arilova,minor_injury,0,1,28,31,0,0,0,0,7,Low,synthetic_simulation
+SYN-09324,Gajuwaka,road_collision,90,3,79,24,0,0,0,0,77,High,synthetic_simulation
+SYN-09327,MVP Colony,public_safety,18,2,30,43,0,0,0,0,34,Low,synthetic_simulation
+SYN-09328,Rushikonda,minor_injury,39,1,39,1,0,0,0,0,37,Low,synthetic_simulation
+SYN-09333,Gajuwaka,water_rescue,42,2,39,42,0,0,0,0,41,Medium,synthetic_simulation
+SYN-09334,NAD Junction,water_rescue,47,2,49,57,0,0,0,0,54,Medium,synthetic_simulation
+SYN-09335,Rushikonda,traffic_obstruction,25,2,15,4,0,0,0,0,30,Low,synthetic_simulation
+SYN-09340,Dwaraka Nagar,traffic_obstruction,45,3,50,56,0,0,0,0,47,Medium,synthetic_simulation
+SYN-09355,NAD Junction,public_safety,20,3,33,10,0,0,0,0,42,Medium,synthetic_simulation
+SYN-09359,NAD Junction,traffic_obstruction,1,1,17,18,0,0,0,0,13,Low,synthetic_simulation
+SYN-09376,Dwaraka Nagar,minor_injury,39,1,18,49,0,0,0,0,40,Medium,synthetic_simulation
+SYN-09381,Maddilapalem,building_fire,83,6,71,7,1,1,0,0,100,Critical,synthetic_simulation
+SYN-09389,Gajuwaka,road_collision,82,4,88,22,1,1,0,0,95,Critical,synthetic_simulation
+SYN-09399,Gajuwaka,medical,47,1,63,4,0,0,0,0,52,Medium,synthetic_simulation
+SYN-09407,MVP Colony,road_collision,38,3,62,11,0,0,0,0,52,Medium,synthetic_simulation
+SYN-09411,Arilova,public_safety,41,2,35,36,0,0,0,0,33,Low,synthetic_simulation
+SYN-09453,Rushikonda,medical,52,2,70,23,0,0,0,0,58,Medium,synthetic_simulation
+SYN-09458,Gajuwaka,public_safety,64,3,55,26,0,0,0,0,39,Low,synthetic_simulation
+SYN-09466,NAD Junction,minor_injury,0,1,31,49,0,0,0,0,2,Low,synthetic_simulation
+SYN-09483,Rushikonda,building_fire,6,2,38,28,0,0,0,0,39,Low,synthetic_simulation
+SYN-09510,NAD Junction,traffic_obstruction,32,2,40,34,0,0,1,0,39,Low,synthetic_simulation
+SYN-09518,Madhurawada,building_fire,75,6,55,15,0,1,0,0,75,High,synthetic_simulation
+SYN-09525,Maddilapalem,medical,64,2,68,29,0,0,1,0,64,High,synthetic_simulation
+SYN-09530,Dwaraka Nagar,building_fire,56,6,38,5,1,1,0,0,95,Critical,synthetic_simulation
+SYN-09531,MVP Colony,medical,49,1,46,1,0,0,0,0,43,Medium,synthetic_simulation
+SYN-09532,Dwaraka Nagar,minor_injury,66,1,91,38,0,0,0,0,75,High,synthetic_simulation
+SYN-09533,RK Beach,traffic_obstruction,53,1,42,24,0,0,0,0,51,Medium,synthetic_simulation
+SYN-09553,Maddilapalem,traffic_obstruction,5,2,51,49,0,0,0,0,24,Low,synthetic_simulation
+SYN-09560,MVP Colony,minor_injury,14,1,33,57,0,0,0,0,24,Low,synthetic_simulation
+SYN-09570,Arilova,water_rescue,18,2,0,14,0,1,0,0,54,Medium,synthetic_simulation
+SYN-09582,Rushikonda,traffic_obstruction,60,3,44,27,0,0,0,0,61,High,synthetic_simulation
+SYN-09588,Arilova,minor_injury,20,1,14,53,0,0,0,0,7,Low,synthetic_simulation
+SYN-09595,Arilova,traffic_obstruction,33,2,23,16,0,0,0,0,29,Low,synthetic_simulation
+SYN-09603,Arilova,water_rescue,32,2,32,21,0,0,0,0,45,Medium,synthetic_simulation
+SYN-09618,RK Beach,traffic_obstruction,25,1,44,2,0,0,1,0,19,Low,synthetic_simulation
+SYN-09641,Dwaraka Nagar,traffic_obstruction,37,1,46,0,0,0,0,0,51,Medium,synthetic_simulation
+SYN-09647,Maddilapalem,road_collision,35,2,37,55,0,0,0,0,44,Medium,synthetic_simulation
+SYN-09672,MVP Colony,minor_injury,27,1,4,35,0,0,0,0,34,Low,synthetic_simulation
+SYN-09690,RK Beach,public_safety,31,4,36,60,0,0,0,0,37,Low,synthetic_simulation
+SYN-09718,Gajuwaka,road_collision,17,1,59,43,0,0,0,0,44,Medium,synthetic_simulation
+SYN-09719,Arilova,medical,72,1,63,24,0,0,0,0,71,High,synthetic_simulation
+SYN-09720,Rushikonda,medical,100,1,100,54,0,0,0,0,75,High,synthetic_simulation
+SYN-09728,RK Beach,public_safety,30,2,37,54,0,0,0,0,40,Medium,synthetic_simulation
+SYN-09762,RK Beach,traffic_obstruction,0,1,7,32,0,0,1,0,12,Low,synthetic_simulation
+SYN-09766,MVP Colony,building_fire,12,7,64,58,1,0,0,0,35,Low,synthetic_simulation
+SYN-09793,Rushikonda,road_collision,63,3,68,48,0,0,1,0,71,High,synthetic_simulation
+SYN-09798,NAD Junction,medical,67,2,33,43,0,0,0,0,57,Medium,synthetic_simulation
+SYN-09834,MVP Colony,minor_injury,6,1,23,29,0,0,0,0,8,Low,synthetic_simulation
+SYN-09842,Gajuwaka,road_collision,57,5,46,46,0,0,0,0,75,High,synthetic_simulation
+SYN-09851,Arilova,road_collision,56,4,41,45,0,0,0,0,55,Medium,synthetic_simulation
+SYN-09853,Dwaraka Nagar,road_collision,94,6,92,11,1,0,0,1,100,Critical,synthetic_simulation
+SYN-09854,NAD Junction,public_safety,52,2,62,24,0,0,0,0,54,Medium,synthetic_simulation
+SYN-09863,Gajuwaka,building_fire,61,7,52,33,0,0,0,0,54,Medium,synthetic_simulation
+SYN-09883,Maddilapalem,medical,18,1,40,12,0,0,1,0,48,Medium,synthetic_simulation
+SYN-09893,NAD Junction,minor_injury,0,1,9,56,0,0,0,0,29,Low,synthetic_simulation
+SYN-09914,Arilova,traffic_obstruction,2,1,6,56,0,0,0,0,5,Low,synthetic_simulation
+SYN-09925,Dwaraka Nagar,building_fire,77,7,83,11,0,0,0,0,86,Critical,synthetic_simulation
+SYN-09926,Rushikonda,road_collision,26,3,6,26,0,0,0,0,47,Medium,synthetic_simulation
+SYN-09930,Rushikonda,traffic_obstruction,45,2,37,43,0,0,1,0,45,Medium,synthetic_simulation
+SYN-09950,NAD Junction,medical,55,2,45,55,0,0,0,0,65,High,synthetic_simulation
+SYN-09956,Dwaraka Nagar,road_collision,59,2,31,29,1,0,0,0,50,Medium,synthetic_simulation
+SYN-09965,Arilova,road_collision,55,2,15,18,0,0,1,0,48,Medium,synthetic_simulation
+SYN-09990,Gajuwaka,medical,100,1,55,29,0,0,0,1,86,Critical,synthetic_simulation

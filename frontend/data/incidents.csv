@@ -1,0 +1,11 @@
+id,title,zone,severity,people,sensitivity,created,critical,cap,status,details
+INC-101,Building fire,MVP Colony,95,8,95,590,1,advanced,Open,Simulated report; dispatcher verification required.
+INC-102,Road traffic collision,Maddilapalem,90,3,90,594,1,standard,Open,Simulated report; dispatcher verification required.
+INC-103,Critical medical request,Gajuwaka,90,1,95,598,1,advanced,Open,Simulated report; dispatcher verification required.
+INC-104,Water rescue request,RK Beach,70,2,85,597,0,standard,Open,Simulated report; dispatcher verification required.
+INC-105,Traffic obstruction,NAD Junction,45,3,50,589,0,standard,Open,Simulated report; dispatcher verification required.
+INC-106,Minor injury,Dwaraka Nagar,25,1,30,600,0,standard,Open,Simulated report; dispatcher verification required.
+INC-107,Assisted patient transport,Arilova,50,1,65,580,0,standard,Responding,Simulated report; dispatcher verification required.
+INC-108,Reported smoke,Madhurawada,65,1,60,601,0,standard,Open,Simulated report; dispatcher verification required.
+INC-109,Public safety assistance,Rushikonda,35,2,30,602,0,standard,Open,Simulated report; dispatcher verification required.
+INC-110,Medical assessment,NAD Junction,45,1,45,603,0,standard,Open,Simulated report; dispatcher verification required.

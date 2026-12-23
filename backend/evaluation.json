@@ -1,0 +1,85 @@
+{
+  "purpose": "Evaluation against synthetic simulator targets only; not real-world performance",
+  "features": [
+    "severity",
+    "people_affected",
+    "time_sensitivity",
+    "waiting_minutes"
+  ],
+  "splits": {
+    "validation": {
+      "rows": 1000,
+      "mean_absolute_error": 8.508,
+      "priority_accuracy": 0.666,
+      "confusion_matrix_label_order": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "confusion_matrix": [
+        [
+          262,
+          65,
+          3,
+          0
+        ],
+        [
+          46,
+          177,
+          68,
+          0
+        ],
+        [
+          1,
+          58,
+          135,
+          34
+        ],
+        [
+          0,
+          2,
+          57,
+          92
+        ]
+      ]
+    },
+    "test": {
+      "rows": 1000,
+      "mean_absolute_error": 8.424,
+      "priority_accuracy": 0.681,
+      "confusion_matrix_label_order": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "confusion_matrix": [
+        [
+          248,
+          78,
+          4,
+          0
+        ],
+        [
+          52,
+          192,
+          45,
+          1
+        ],
+        [
+          2,
+          55,
+          149,
+          23
+        ],
+        [
+          0,
+          3,
+          56,
+          92
+        ]
+      ]
+    }
+  }
+}

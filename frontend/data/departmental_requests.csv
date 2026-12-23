@@ -1,0 +1,16 @@
+incident_id,department,units
+INC-101,medical,2
+INC-101,fire,2
+INC-101,police,1
+INC-101,rescue,1
+INC-102,medical,1
+INC-102,police,1
+INC-103,medical,1
+INC-104,rescue,1
+INC-104,medical,1
+INC-105,police,1
+INC-106,medical,1
+INC-107,medical,1
+INC-108,fire,1
+INC-109,police,1
+INC-110,medical,1

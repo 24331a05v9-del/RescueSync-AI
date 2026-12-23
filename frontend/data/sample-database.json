@@ -1,0 +1,638 @@
+{
+  "clock": 605,
+  "weights": [
+    45,
+    20,
+    25,
+    10
+  ],
+  "incidents": [
+    {
+      "id": "INC-101",
+      "title": "Building fire",
+      "zone": "MVP Colony",
+      "severity": 95,
+      "people": 8,
+      "sensitivity": 95,
+      "created": 590,
+      "needs": {
+        "medical": 2,
+        "fire": 2,
+        "police": 1,
+        "rescue": 1
+      },
+      "critical": true,
+      "cap": "advanced",
+      "status": "Open",
+      "details": "Simulated report; dispatcher verification required."
+    },
+    {
+      "id": "INC-102",
+      "title": "Road traffic collision",
+      "zone": "Maddilapalem",
+      "severity": 90,
+      "people": 3,
+      "sensitivity": 90,
+      "created": 594,
+      "needs": {
+        "medical": 1,
+        "police": 1
+      },
+      "critical": true,
+      "cap": "standard",
+      "status": "Open",
+      "details": "Simulated report; dispatcher verification required."
+    },
+    {
+      "id": "INC-103",
+      "title": "Critical medical request",
+      "zone": "Gajuwaka",
+      "severity": 90,
+      "people": 1,
+      "sensitivity": 95,
+      "created": 598,
+      "needs": {
+        "medical": 1
+      },
+      "critical": true,
+      "cap": "advanced",
+      "status": "Open",
+      "details": "Simulated report; dispatcher verification required."
+    },
+    {
+      "id": "INC-104",
+      "title": "Water rescue request",
+      "zone": "RK Beach",
+      "severity": 70,
+      "people": 2,
+      "sensitivity": 85,
+      "created": 597,
+      "needs": {
+        "rescue": 1,
+        "medical": 1
+      },
+      "critical": false,
+      "cap": "standard",
+      "status": "Open",
+      "details": "Simulated report; dispatcher verification required."
+    },
+    {
+      "id": "INC-105",
+      "title": "Traffic obstruction",
+      "zone": "NAD Junction",
+      "severity": 45,
+      "people": 3,
+      "sensitivity": 50,
+      "created": 589,
+      "needs": {
+        "police": 1
+      },
+      "critical": false,
+      "cap": "standard",
+      "status": "Open",
+      "details": "Simulated report; dispatcher verification required."
+    },
+    {
+      "id": "INC-106",
+      "title": "Minor injury",
+      "zone": "Dwaraka Nagar",
+      "severity": 25,
+      "people": 1,
+      "sensitivity": 30,
+      "created": 600,
+      "needs": {
+        "medical": 1
+      },
+      "critical": false,
+      "cap": "standard",
+      "status": "Open",
+      "details": "Simulated report; dispatcher verification required."
+    },
+    {
+      "id": "INC-107",
+      "title": "Assisted patient transport",
+      "zone": "Arilova",
+      "severity": 50,
+      "people": 1,
+      "sensitivity": 65,
+      "created": 580,
+      "needs": {
+        "medical": 1
+      },
+      "critical": false,
+      "cap": "standard",
+      "status": "Responding",
+      "details": "Simulated report; dispatcher verification required."
+    },
+    {
+      "id": "INC-108",
+      "title": "Reported smoke",
+      "zone": "Madhurawada",
+      "severity": 65,
+      "people": 1,
+      "sensitivity": 60,
+      "created": 601,
+      "needs": {
+        "fire": 1
+      },
+      "critical": false,
+      "cap": "standard",
+      "status": "Open",
+      "details": "Simulated report; dispatcher verification required."
+    },
+    {
+      "id": "INC-109",
+      "title": "Public safety assistance",
+      "zone": "Rushikonda",
+      "severity": 35,
+      "people": 2,
+      "sensitivity": 30,
+      "created": 602,
+      "needs": {
+        "police": 1
+      },
+      "critical": false,
+      "cap": "standard",
+      "status": "Open",
+      "details": "Simulated report; dispatcher verification required."
+    },
+    {
+      "id": "INC-110",
+      "title": "Medical assessment",
+      "zone": "NAD Junction",
+      "severity": 45,
+      "people": 1,
+      "sensitivity": 45,
+      "created": 603,
+      "needs": {
+        "medical": 1
+      },
+      "critical": false,
+      "cap": "standard",
+      "status": "Open",
+      "details": "Simulated report; dispatcher verification required."
+    }
+  ],
+  "resources": [
+    {
+      "id": "AMB-01",
+      "dept": "medical",
+      "zone": "Dwaraka Nagar",
+      "capacity": 1,
+      "equipment": "standard",
+      "status": "En route",
+      "mission": "INC-106",
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "AMB-02",
+      "dept": "medical",
+      "zone": "Arilova",
+      "capacity": 1,
+      "equipment": "advanced",
+      "status": "Transporting",
+      "mission": "INC-107",
+      "provider": "City response",
+      "onboard": true,
+      "maxKm": 25,
+      "destination": "HOS-03"
+    },
+    {
+      "id": "AMB-03",
+      "dept": "medical",
+      "zone": "Maddilapalem",
+      "capacity": 1,
+      "equipment": "advanced",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "AMB-04",
+      "dept": "medical",
+      "zone": "MVP Colony",
+      "capacity": 1,
+      "equipment": "advanced",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "AMB-05",
+      "dept": "medical",
+      "zone": "Madhurawada",
+      "capacity": 1,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "DFA Hospital (demo)",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "AMB-06",
+      "dept": "medical",
+      "zone": "Gajuwaka",
+      "capacity": 1,
+      "equipment": "advanced",
+      "status": "Unavailable",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "AMB-07",
+      "dept": "medical",
+      "zone": "NAD Junction",
+      "capacity": 1,
+      "equipment": "advanced",
+      "status": "Available",
+      "mission": null,
+      "provider": "West Zone Medical (demo)",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "AMB-08",
+      "dept": "medical",
+      "zone": "Rushikonda",
+      "capacity": 1,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "Coastal Medical (demo)",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "FIR-01",
+      "dept": "fire",
+      "zone": "MVP Colony",
+      "capacity": 4,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "FIR-02",
+      "dept": "fire",
+      "zone": "Gajuwaka",
+      "capacity": 4,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "FIR-03",
+      "dept": "fire",
+      "zone": "NAD Junction",
+      "capacity": 4,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "FIR-04",
+      "dept": "fire",
+      "zone": "Madhurawada",
+      "capacity": 4,
+      "equipment": "standard",
+      "status": "Unavailable",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "POL-01",
+      "dept": "police",
+      "zone": "Dwaraka Nagar",
+      "capacity": 2,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "POL-02",
+      "dept": "police",
+      "zone": "Maddilapalem",
+      "capacity": 2,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "POL-03",
+      "dept": "police",
+      "zone": "Gajuwaka",
+      "capacity": 2,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "POL-04",
+      "dept": "police",
+      "zone": "NAD Junction",
+      "capacity": 2,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "POL-05",
+      "dept": "police",
+      "zone": "RK Beach",
+      "capacity": 2,
+      "equipment": "standard",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "RES-01",
+      "dept": "rescue",
+      "zone": "RK Beach",
+      "capacity": 4,
+      "equipment": "specialist",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "RES-02",
+      "dept": "rescue",
+      "zone": "Arilova",
+      "capacity": 4,
+      "equipment": "specialist",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    },
+    {
+      "id": "RES-03",
+      "dept": "rescue",
+      "zone": "Madhurawada",
+      "capacity": 4,
+      "equipment": "specialist",
+      "status": "Available",
+      "mission": null,
+      "provider": "City response",
+      "onboard": false,
+      "maxKm": 25
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "HOS-01",
+      "name": "DFA Hospital (demo)",
+      "zone": "Madhurawada",
+      "capacity": 3,
+      "advanced": true,
+      "available": true
+    },
+    {
+      "id": "HOS-02",
+      "name": "West Zone Medical (demo)",
+      "zone": "NAD Junction",
+      "capacity": 2,
+      "advanced": true,
+      "available": true
+    },
+    {
+      "id": "HOS-03",
+      "name": "North Zone Medical (demo)",
+      "zone": "Arilova",
+      "capacity": 3,
+      "advanced": true,
+      "available": true
+    },
+    {
+      "id": "HOS-04",
+      "name": "Coastal Medical (demo)",
+      "zone": "Rushikonda",
+      "capacity": 2,
+      "advanced": false,
+      "available": true
+    },
+    {
+      "id": "HOS-05",
+      "name": "South City Medical (demo)",
+      "zone": "Gajuwaka",
+      "capacity": 2,
+      "advanced": true,
+      "available": true
+    },
+    {
+      "id": "HOS-06",
+      "name": "Central Care Hospital (demo)",
+      "zone": "Maddilapalem",
+      "capacity": 1,
+      "advanced": false,
+      "available": true
+    }
+  ],
+  "audit": [
+    {
+      "at": 605,
+      "event": "Recalculated",
+      "detail": "Initial multi-incident optimization"
+    }
+  ],
+  "calls": [],
+  "approvals": [],
+  "previous": [],
+  "plan": [
+    {
+      "resource": "AMB-01",
+      "incident": "INC-106",
+      "dept": "medical",
+      "status": "Protected",
+      "eta": 3,
+      "distance": 0,
+      "hospital": null
+    },
+    {
+      "resource": "AMB-02",
+      "incident": "INC-107",
+      "dept": "medical",
+      "status": "Protected",
+      "eta": 3,
+      "distance": 0,
+      "hospital": "HOS-03"
+    },
+    {
+      "resource": "AMB-03",
+      "incident": "INC-101",
+      "dept": "medical",
+      "status": "Recommended",
+      "eta": 9,
+      "distance": 2.9088090917439837,
+      "hospital": "HOS-03"
+    },
+    {
+      "resource": "AMB-04",
+      "incident": "INC-101",
+      "dept": "medical",
+      "status": "Recommended",
+      "eta": 3,
+      "distance": 0,
+      "hospital": "HOS-03"
+    },
+    {
+      "resource": "AMB-05",
+      "incident": "INC-102",
+      "dept": "medical",
+      "status": "Recommended",
+      "eta": 31,
+      "distance": 12.065769836686034,
+      "hospital": "HOS-06"
+    },
+    {
+      "resource": "AMB-07",
+      "incident": "INC-103",
+      "dept": "medical",
+      "status": "Recommended",
+      "eta": 20,
+      "distance": 7.6980562017414815,
+      "hospital": "HOS-05"
+    },
+    {
+      "resource": "AMB-08",
+      "incident": "INC-104",
+      "dept": "medical",
+      "status": "Recommended",
+      "eta": 32,
+      "distance": 12.346248040941582,
+      "hospital": "HOS-02"
+    },
+    {
+      "resource": "FIR-01",
+      "incident": "INC-101",
+      "dept": "fire",
+      "status": "Recommended",
+      "eta": 3,
+      "distance": 0,
+      "hospital": null
+    },
+    {
+      "resource": "FIR-02",
+      "incident": "INC-101",
+      "dept": "fire",
+      "status": "Recommended",
+      "eta": 45,
+      "distance": 17.93258001046929,
+      "hospital": null
+    },
+    {
+      "resource": "FIR-03",
+      "incident": "INC-108",
+      "dept": "fire",
+      "status": "Recommended",
+      "eta": 47,
+      "distance": 18.627027345774035,
+      "hospital": null
+    },
+    {
+      "resource": "POL-01",
+      "incident": "INC-102",
+      "dept": "police",
+      "status": "Recommended",
+      "eta": 6,
+      "distance": 1.6425822573431592,
+      "hospital": null
+    },
+    {
+      "resource": "POL-02",
+      "incident": "INC-101",
+      "dept": "police",
+      "status": "Recommended",
+      "eta": 9,
+      "distance": 2.9088090917439837,
+      "hospital": null
+    },
+    {
+      "resource": "POL-04",
+      "incident": "INC-105",
+      "dept": "police",
+      "status": "Recommended",
+      "eta": 3,
+      "distance": 0,
+      "hospital": null
+    },
+    {
+      "resource": "POL-05",
+      "incident": "INC-109",
+      "dept": "police",
+      "status": "Recommended",
+      "eta": 32,
+      "distance": 12.346248040941582,
+      "hospital": null
+    },
+    {
+      "resource": "RES-01",
+      "incident": "INC-104",
+      "dept": "rescue",
+      "status": "Recommended",
+      "eta": 3,
+      "distance": 0,
+      "hospital": null
+    },
+    {
+      "resource": "RES-02",
+      "incident": "INC-101",
+      "dept": "rescue",
+      "status": "Recommended",
+      "eta": 10,
+      "distance": 3.5303748916732176,
+      "hospital": null
+    }
+  ],
+  "shortages": [
+    {
+      "incident": "INC-110",
+      "dept": "medical",
+      "needed": 1,
+      "served": 0,
+      "missing": 1
+    }
+  ],
+  "scenario": "Overview",
+  "seq": 110,
+  "solver": "Exact min-cost flow (resource assignment)",
+  "lastReason": "Initial multi-incident optimization"
+}

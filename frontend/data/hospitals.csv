@@ -1,0 +1,7 @@
+id,name,zone,capacity,advanced,available
+HOS-01,DFA Hospital (demo),Madhurawada,3,1,1
+HOS-02,West Zone Medical (demo),NAD Junction,2,1,1
+HOS-03,North Zone Medical (demo),Arilova,3,1,1
+HOS-04,Coastal Medical (demo),Rushikonda,2,0,1
+HOS-05,South City Medical (demo),Gajuwaka,2,1,1
+HOS-06,Central Care Hospital (demo),Maddilapalem,1,0,1

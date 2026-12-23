@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Runtime SQLite database (auto-initialized from frontend/data/rescuesync_demo.sqlite)
+backend/data/rescuesync_live.sqlite
+backend/data/rescuesync_live.sqlite-wal
+backend/data/rescuesync_live.sqlite-shm
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs & OS / editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

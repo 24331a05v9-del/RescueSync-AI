@@ -1,0 +1,17 @@
+resource,incident,dept,status,eta,distance,hospital
+AMB-01,INC-106,medical,Protected,3,0.0,
+AMB-02,INC-107,medical,Protected,3,0.0,HOS-03
+AMB-03,INC-101,medical,Recommended,9,2.9088090917439837,HOS-03
+AMB-04,INC-101,medical,Recommended,3,0.0,HOS-03
+AMB-05,INC-102,medical,Recommended,31,12.065769836686034,HOS-06
+AMB-07,INC-103,medical,Recommended,20,7.6980562017414815,HOS-05
+AMB-08,INC-104,medical,Recommended,32,12.346248040941582,HOS-02
+FIR-01,INC-101,fire,Recommended,3,0.0,
+FIR-02,INC-101,fire,Recommended,45,17.93258001046929,
+FIR-03,INC-108,fire,Recommended,47,18.627027345774035,
+POL-01,INC-102,police,Recommended,6,1.6425822573431592,
+POL-02,INC-101,police,Recommended,9,2.9088090917439837,
+POL-04,INC-105,police,Recommended,3,0.0,
+POL-05,INC-109,police,Recommended,32,12.346248040941582,
+RES-01,INC-104,rescue,Recommended,3,0.0,
+RES-02,INC-101,rescue,Recommended,10,3.5303748916732176,

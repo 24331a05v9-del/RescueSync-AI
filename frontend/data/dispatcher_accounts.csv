@@ -1,0 +1,6 @@
+role,email,access
+Central,central@rescuesync.demo,All departments
+Medical,medical@rescuesync.demo,Medical approvals
+Fire,fire@rescuesync.demo,Fire approvals
+Police,police@rescuesync.demo,Police approvals
+Rescue,rescue@rescuesync.demo,Rescue approvals
